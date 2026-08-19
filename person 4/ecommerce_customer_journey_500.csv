@@ -1,0 +1,501 @@
+customer_id,session_id,timestamp,event_sequence,product_id,category,price,discount_percent,rating,delivery_days,cart_value,cart_items,checkout_duration,payment_method,payment_attempts,payment_failures,payment_status,failure_reason,feedback_text,purchase_completed
+C10001,S10001,2026-04-27 17:41:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0125,Fashion,59999,10,4.4,4,161997.3,3,211,Wallet,1,0,Success,None,,Yes
+C10002,S10002,2026-03-19 03:24:00,product_view>add_to_cart>checkout_start>exit,P0130,Electronics,799,5,4.0,13,759.05,1,409,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10003,S10003,2026-05-28 16:27:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0877,Electronics,999,25,4.5,7,749.25,1,157,UPI,1,0,Success,None,,Yes
+C10004,S10004,2026-01-18 22:33:00,search>product_view>product_compare>product_view>exit,P0967,Books,3999,20,4.9,5,9597.6,3,0,UPI,0,0,Not Attempted,None,Need more information about this product,No
+C10005,S10005,2026-06-01 07:43:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0691,Books,1499,25,4.0,2,1124.25,1,157,Credit Card,1,0,Success,None,,Yes
+C10006,S10006,2026-02-20 22:29:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0750,Accessories,3999,5,4.0,6,11397.15,3,505,UPI,1,1,Failed,Payment Gateway Error,Payment failed twice,No
+C10007,S10007,2026-01-31 01:54:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0488,Accessories,2499,25,5.0,9,3748.5,2,162,UPI,1,0,Success,None,,Yes
+C10008,S10008,2026-02-19 01:46:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0316,Fashion,24999,25,4.5,6,37498.5,2,127,Net Banking,1,0,Success,None,,Yes
+C10009,S10009,2026-01-26 18:03:00,search>product_view>product_compare>product_view>exit,P0862,Beauty,14999,20,3.8,5,23998.4,2,0,Debit Card,0,0,Not Attempted,None,I cannot decide between the products,No
+C10010,S10010,2026-01-17 21:11:00,product_view>product_compare>product_view>product_compare>exit,P0981,Electronics,799,5,4.4,3,1518.1,2,0,Net Banking,0,0,Not Attempted,None,Need more information about this product,No
+C10011,S10011,2026-06-27 02:42:00,product_view>product_compare>product_view>product_compare>exit,P0796,Electronics,59999,0,3.8,9,179997.0,3,0,Debit Card,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10012,S10012,2026-06-23 23:17:00,product_view>add_to_cart>checkout_start>exit,P0612,Sports,999,20,3.8,2,1598.4,2,982,Credit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10013,S10013,2026-04-09 12:34:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0713,Electronics,3999,15,4.2,1,6798.3,2,284,UPI,1,0,Success,None,,Yes
+C10014,S10014,2026-04-14 14:49:00,product_view>product_compare>add_to_cart>exit,P0187,Fashion,59999,15,3.0,2,152997.45,3,0,Net Banking,0,0,Not Attempted,None,,No
+C10015,S10015,2026-06-25 21:21:00,product_view>add_to_cart>exit,P0652,Beauty,59999,5,3.2,4,113998.1,2,63,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10016,S10016,2026-01-12 23:44:00,product_view>add_to_cart>checkout_start>exit,P0121,Books,24999,20,3.8,10,19999.2,1,196,UPI,0,0,Not Attempted,None,Delivery time is too long,No
+C10017,S10017,2026-01-14 05:34:00,search>product_view>add_to_cart>checkout_start>exit,P0385,Beauty,39999,15,3.5,10,101997.45,3,388,Net Banking,0,0,Not Attempted,None,I need faster delivery,No
+C10018,S10018,2026-01-18 12:06:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0774,Fashion,5999,10,4.3,7,16197.3,3,386,UPI,3,3,Failed,Card Declined,Payment failed,No
+C10019,S10019,2026-02-15 14:23:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0294,Beauty,14999,15,3.6,3,25498.3,2,593,UPI,3,3,Failed,Bank Timeout,Payment failed,No
+C10020,S10020,2026-04-30 01:15:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0195,Electronics,1499,5,3.3,7,1424.05,1,181,Credit Card,2,2,Failed,Card Declined,Payment gateway is not working,No
+C10021,S10021,2026-02-22 06:16:00,product_view>add_to_cart>exit,P0813,Grocery,59999,0,4.9,9,119998.0,2,148,Debit Card,0,0,Not Attempted,None,Too expensive,No
+C10022,S10022,2026-05-17 11:57:00,product_view>add_to_cart>checkout_start>exit,P0158,Books,499,20,4.0,8,1197.6,3,215,Wallet,0,0,Not Attempted,None,Delivery is too late,No
+C10023,S10023,2026-05-04 06:02:00,search>product_view>add_to_cart>checkout_start>exit,P0513,Beauty,799,20,4.1,15,639.2,1,313,Net Banking,0,0,Not Attempted,None,I need faster delivery,No
+C10024,S10024,2026-05-03 06:04:00,search>product_view>add_to_cart>exit,P0344,Books,2499,0,3.3,3,4998.0,2,144,UPI,0,0,Not Attempted,None,Too expensive,No
+C10025,S10025,2026-01-14 16:04:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0618,Beauty,2499,5,3.8,6,2374.05,1,1156,Credit Card,0,0,Not Attempted,None,Too many checkout steps,No
+C10026,S10026,2026-04-22 16:27:00,product_view>product_compare>add_to_cart>exit,P0783,Electronics,14999,10,4.2,2,13499.1,1,0,UPI,0,0,Not Attempted,None,,No
+C10027,S10027,2026-02-19 21:54:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0719,Sports,1499,25,3.5,6,3372.75,3,291,Net Banking,1,0,Success,None,,Yes
+C10028,S10028,2026-06-15 15:48:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0194,Electronics,39999,15,4.3,5,67998.3,2,249,Debit Card,1,0,Success,None,,Yes
+C10029,S10029,2026-03-22 18:24:00,search>product_view>add_to_cart>exit,P0674,Grocery,499,0,3.8,2,1497.0,3,0,UPI,0,0,Not Attempted,None,,No
+C10030,S10030,2026-01-28 07:01:00,search>product_view>add_to_cart>checkout_start>exit,P0230,Grocery,499,10,3.9,6,449.1,1,705,Credit Card,0,0,Not Attempted,None,Too many checkout steps,No
+C10031,S10031,2026-05-23 08:22:00,search>product_view>add_to_cart>checkout_start>exit,P0735,Grocery,59999,5,3.8,4,56999.05,1,940,Credit Card,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10032,S10032,2026-05-27 09:01:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0373,Beauty,999,30,5.0,2,699.3,1,359,Credit Card,2,2,Failed,Insufficient Funds,Payment failed twice,No
+C10033,S10033,2026-01-05 15:23:00,search>product_view>add_to_cart>exit,P0508,Beauty,3999,10,4.1,2,7198.2,2,0,Wallet,0,0,Not Attempted,None,,No
+C10034,S10034,2026-06-03 22:00:00,search>product_view>add_to_cart>checkout_start>exit,P0128,Books,799,10,3.5,13,1438.2,2,340,Wallet,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10035,S10035,2026-04-21 16:34:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0494,Fashion,24999,5,4.6,5,47498.1,2,244,Wallet,1,0,Success,None,,Yes
+C10036,S10036,2026-06-21 12:04:00,search>product_view>add_to_cart>exit,P0472,Beauty,5999,10,3.4,6,16197.3,3,104,Debit Card,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10037,S10037,2026-03-15 14:06:00,search>product_view>add_to_cart>exit,P0667,Sports,999,5,4.2,7,1898.1,2,140,Wallet,0,0,Not Attempted,None,Too expensive,No
+C10038,S10038,2026-02-25 15:38:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0315,Sports,5999,30,3.0,10,8398.6,2,422,Net Banking,0,0,Not Attempted,None,I need faster delivery,No
+C10039,S10039,2026-05-01 06:33:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0390,Fashion,14999,25,3.4,10,11249.25,1,66,Credit Card,1,0,Success,None,,Yes
+C10040,S10040,2026-01-09 17:54:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0586,Beauty,24999,30,4.2,2,52497.9,3,384,Net Banking,1,1,Failed,Insufficient Funds,Payment failed,No
+C10041,S10041,2026-06-12 20:05:00,search>product_view>product_compare>product_view>exit,P0897,Fashion,5999,5,4.5,3,17097.15,3,0,UPI,0,0,Not Attempted,None,I cannot decide between the products,No
+C10042,S10042,2026-01-25 14:34:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0783,Accessories,14999,20,4.2,10,23998.4,2,272,Wallet,1,0,Success,None,,Yes
+C10043,S10043,2026-06-15 10:06:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0262,Accessories,59999,30,4.0,8,41999.3,1,302,Net Banking,2,2,Failed,OTP Failure,Payment failed,No
+C10044,S10044,2026-05-11 05:31:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0340,Sports,2499,10,3.9,6,2249.1,1,756,Credit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10045,S10045,2026-01-13 00:37:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0517,Grocery,3999,20,3.3,8,3199.2,1,190,Wallet,3,3,Failed,OTP Failure,Payment gateway is not working,No
+C10046,S10046,2026-01-02 09:45:00,product_view>add_to_cart>checkout_start>exit,P0405,Books,5999,30,3.7,14,12597.9,3,319,Credit Card,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10047,S10047,2026-03-30 17:48:00,search>product_view>product_compare>product_view>exit,P0498,Electronics,3999,25,3.8,7,5998.5,2,0,Wallet,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10048,S10048,2026-01-16 14:46:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0238,Grocery,9999,5,4.7,1,18998.1,2,254,Debit Card,1,0,Success,None,,Yes
+C10049,S10049,2026-06-10 11:12:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0384,Grocery,5999,10,4.3,2,16197.3,3,512,Debit Card,1,1,Failed,Bank Timeout,Payment failed,No
+C10050,S10050,2026-06-23 04:55:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0304,Beauty,499,20,3.1,3,798.4,2,239,Credit Card,1,0,Success,None,,Yes
+C10051,S10051,2026-02-16 23:32:00,search>product_view>product_compare>product_view>exit,P0271,Books,24999,20,4.3,2,19999.2,1,0,Wallet,0,0,Not Attempted,None,I cannot decide between the products,No
+C10052,S10052,2026-03-14 13:00:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0177,Beauty,24999,25,3.9,4,37498.5,2,148,Wallet,1,0,Success,None,,Yes
+C10053,S10053,2026-04-08 07:35:00,search>product_view>add_to_cart>exit,P0777,Grocery,3999,5,3.7,9,3799.05,1,117,UPI,0,0,Not Attempted,None,Price is too high,No
+C10054,S10054,2026-03-21 14:40:00,search>product_view>add_to_cart>checkout_start>exit,P0851,Home,14999,25,4.4,11,33747.75,3,305,Net Banking,0,0,Not Attempted,None,Delivery is too late,No
+C10055,S10055,2026-02-21 02:39:00,search>product_view>add_to_cart>exit,P0349,Accessories,9999,0,4.7,10,19998.0,2,54,Debit Card,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10056,S10056,2026-05-26 13:46:00,search>product_view>add_to_cart>checkout_start>exit,P0448,Sports,2499,20,4.6,13,5997.6,3,464,Credit Card,0,0,Not Attempted,None,I need faster delivery,No
+C10057,S10057,2026-05-07 01:19:00,product_view>product_compare>product_view>product_compare>exit,P0761,Accessories,59999,15,3.6,8,50999.15,1,0,Net Banking,0,0,Not Attempted,None,Need more information about this product,No
+C10058,S10058,2026-03-28 11:42:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0535,Books,59999,20,3.9,6,95998.4,2,241,Debit Card,3,3,Failed,Insufficient Funds,Unable to complete payment,No
+C10059,S10059,2026-01-23 02:20:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0296,Home,1499,25,4.3,8,3372.75,3,273,Debit Card,1,0,Success,None,,Yes
+C10060,S10060,2026-02-05 16:06:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0332,Sports,3999,5,4.6,5,11397.15,3,201,UPI,1,0,Success,None,,Yes
+C10061,S10061,2026-02-23 12:21:00,product_view>add_to_cart>checkout_start>exit,P0753,Home,9999,0,3.8,9,19998.0,2,309,Debit Card,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10062,S10062,2026-01-22 02:27:00,product_view>add_to_cart>exit,P0510,Fashion,9999,5,4.0,10,9499.05,1,63,Wallet,0,0,Not Attempted,None,Too expensive,No
+C10063,S10063,2026-04-12 22:15:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0720,Grocery,24999,30,3.5,10,52497.9,3,280,Net Banking,1,0,Success,None,,Yes
+C10064,S10064,2026-04-18 11:18:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0412,Grocery,24999,20,3.4,11,59997.6,3,221,Credit Card,0,0,Not Attempted,None,I need faster delivery,No
+C10065,S10065,2026-02-13 23:59:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0665,Home,799,5,4.5,1,2277.15,3,298,Debit Card,2,2,Failed,Card Declined,Payment gateway is not working,No
+C10066,S10066,2026-01-14 06:59:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0370,Beauty,39999,20,4.8,4,95997.6,3,252,Credit Card,1,1,Failed,Bank Timeout,Payment failed twice,No
+C10067,S10067,2026-05-25 15:02:00,product_view>product_compare>add_to_cart>exit,P0709,Sports,59999,30,4.1,10,83998.6,2,0,Debit Card,0,0,Not Attempted,None,,No
+C10068,S10068,2026-02-19 21:27:00,product_view>add_to_cart>checkout_start>exit,P0548,Accessories,799,20,4.7,1,1917.6,3,693,Debit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10069,S10069,2026-06-25 10:39:00,product_view>add_to_cart>checkout_start>exit,P0883,Electronics,39999,30,4.3,11,27999.3,1,479,Net Banking,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10070,S10070,2026-04-26 21:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0193,Accessories,9999,10,3.7,7,26997.3,3,237,Debit Card,1,0,Success,None,,Yes
+C10071,S10071,2026-04-01 12:44:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0778,Sports,5999,30,4.3,9,4199.3,1,257,Debit Card,1,0,Success,None,,Yes
+C10072,S10072,2026-03-15 21:52:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0773,Electronics,14999,15,4.9,7,38247.45,3,173,Net Banking,1,0,Success,None,,Yes
+C10073,S10073,2026-05-19 16:26:00,product_view>product_compare>add_to_cart>exit,P0308,Electronics,2499,20,4.1,3,3998.4,2,0,UPI,0,0,Not Attempted,None,,No
+C10074,S10074,2026-02-13 21:30:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0418,Home,14999,0,5.0,9,14999.0,1,258,UPI,2,2,Failed,Card Declined,Transaction failed,No
+C10075,S10075,2026-05-09 17:59:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0525,Sports,9999,15,2.7,4,8499.15,1,562,Wallet,1,1,Failed,Bank Timeout,Unable to complete payment,No
+C10076,S10076,2026-05-21 23:52:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0448,Grocery,14999,10,4.6,1,26998.2,2,174,Net Banking,1,0,Success,None,,Yes
+C10077,S10077,2026-04-09 09:05:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0453,Accessories,3999,20,4.1,9,6398.4,2,376,Credit Card,1,1,Failed,OTP Failure,Payment failed,No
+C10078,S10078,2026-02-28 06:08:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0822,Accessories,5999,15,3.9,3,5099.15,1,231,Wallet,2,2,Failed,Bank Timeout,Transaction failed,No
+C10079,S10079,2026-06-16 01:46:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0115,Accessories,59999,5,4.2,7,56999.05,1,1007,Debit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10080,S10080,2026-06-05 09:25:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0972,Books,39999,30,3.0,9,55998.6,2,215,UPI,1,1,Failed,Card Declined,Payment failed twice,No
+C10081,S10081,2026-05-17 06:40:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0544,Fashion,799,30,4.0,2,1677.9,3,587,UPI,1,1,Failed,Card Declined,Unable to complete payment,No
+C10082,S10082,2026-03-10 13:42:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0249,Grocery,1499,20,4.3,13,1199.2,1,303,UPI,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10083,S10083,2026-06-16 12:12:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0337,Home,9999,25,4.9,5,22497.75,3,459,Debit Card,1,1,Failed,Bank Timeout,Payment gateway is not working,No
+C10084,S10084,2026-06-22 09:47:00,product_view>add_to_cart>exit,P0701,Books,2499,5,3.8,7,4748.1,2,60,Net Banking,0,0,Not Attempted,None,I found a cheaper product,No
+C10085,S10085,2026-04-15 10:46:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0688,Books,2499,25,3.7,5,5622.75,3,281,UPI,1,0,Success,None,,Yes
+C10086,S10086,2026-05-06 04:18:00,search>product_view>product_compare>product_view>exit,P0720,Electronics,59999,15,3.8,5,50999.15,1,0,Credit Card,0,0,Not Attempted,None,Need more information about this product,No
+C10087,S10087,2026-05-04 17:11:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0743,Home,799,25,4.6,1,1198.5,2,93,Debit Card,1,0,Success,None,,Yes
+C10088,S10088,2026-01-17 17:47:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0434,Sports,59999,15,4.3,3,152997.45,3,272,Wallet,1,0,Success,None,,Yes
+C10089,S10089,2026-01-31 06:54:00,search>product_view>product_compare>product_view>exit,P0944,Sports,9999,30,3.8,5,13998.6,2,0,UPI,0,0,Not Attempted,None,I cannot decide between the products,No
+C10090,S10090,2026-06-26 10:03:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0192,Books,5999,0,4.4,13,11998.0,2,370,Debit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10091,S10091,2026-05-04 04:24:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0582,Beauty,499,20,4.2,9,1197.6,3,270,UPI,1,0,Success,None,,Yes
+C10092,S10092,2026-03-26 20:24:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0764,Sports,5999,0,4.6,3,5999.0,1,120,UPI,1,0,Success,None,,Yes
+C10093,S10093,2026-06-11 20:29:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0497,Home,9999,10,3.7,9,26997.3,3,495,UPI,2,2,Failed,Card Declined,Payment failed,No
+C10094,S10094,2026-05-06 23:52:00,product_view>add_to_cart>checkout_start>exit,P0322,Books,9999,15,3.9,4,8499.15,1,1007,Debit Card,0,0,Not Attempted,None,Too many checkout steps,No
+C10095,S10095,2026-02-04 21:17:00,product_view>add_to_cart>exit,P0968,Fashion,9999,0,3.9,4,29997.0,3,144,Debit Card,0,0,Not Attempted,None,Price is too high,No
+C10096,S10096,2026-01-13 19:45:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0700,Beauty,1499,30,3.3,4,1049.3,1,93,Debit Card,1,0,Success,None,,Yes
+C10097,S10097,2026-04-09 16:14:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0917,Sports,999,0,4.3,1,1998.0,2,104,Debit Card,1,0,Success,None,,Yes
+C10098,S10098,2026-02-18 15:24:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0229,Electronics,59999,15,4.2,9,50999.15,1,211,Debit Card,1,0,Success,None,,Yes
+C10099,S10099,2026-01-21 04:27:00,search>product_view>product_compare>product_view>exit,P0615,Accessories,1499,20,4.1,1,3597.6,3,0,Net Banking,0,0,Not Attempted,None,I cannot decide between the products,No
+C10100,S10100,2026-06-04 13:54:00,product_view>add_to_cart>exit,P0536,Grocery,39999,10,4.0,8,71998.2,2,16,Debit Card,0,0,Not Attempted,None,Price is too high,No
+C10101,S10101,2026-02-20 09:33:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0490,Books,24999,20,3.3,5,59997.6,3,513,UPI,3,3,Failed,Insufficient Funds,Payment gateway is not working,No
+C10102,S10102,2026-03-24 12:52:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0523,Beauty,3999,30,3.9,8,8397.9,3,520,Net Banking,2,2,Failed,Card Declined,Payment failed twice,No
+C10103,S10103,2026-05-06 08:46:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0168,Accessories,799,30,3.9,2,559.3,1,210,Wallet,1,0,Success,None,,Yes
+C10104,S10104,2026-06-24 11:33:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0786,Books,799,15,3.7,6,1358.3,2,960,Wallet,0,0,Not Attempted,None,Checkout took too long,No
+C10105,S10105,2026-04-16 12:57:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0258,Beauty,39999,15,4.0,4,67998.3,2,1187,UPI,0,0,Not Attempted,None,Checkout is complicated,No
+C10106,S10106,2026-05-28 06:48:00,product_view>add_to_cart>checkout_start>exit,P0965,Grocery,14999,30,4.3,11,31497.9,3,272,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10107,S10107,2026-05-09 06:08:00,search>product_view>add_to_cart>checkout_start>exit,P0447,Sports,3999,0,5.0,3,11997.0,3,631,Credit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10108,S10108,2026-05-17 03:48:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0485,Beauty,5999,15,4.2,6,10198.3,2,286,Wallet,1,0,Success,None,,Yes
+C10109,S10109,2026-01-10 21:51:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0261,Home,24999,0,4.2,2,74997.0,3,166,Wallet,1,0,Success,None,,Yes
+C10110,S10110,2026-02-20 01:29:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0873,Beauty,14999,0,4.1,6,29998.0,2,337,Wallet,1,1,Failed,Insufficient Funds,Payment gateway is not working,No
+C10111,S10111,2026-06-29 13:06:00,search>product_view>product_compare>product_view>exit,P0107,Electronics,1499,10,3.0,4,2698.2,2,0,UPI,0,0,Not Attempted,None,I cannot decide between the products,No
+C10112,S10112,2026-02-02 07:37:00,search>product_view>add_to_cart>checkout_start>exit,P0489,Home,14999,25,4.1,7,33747.75,3,189,Net Banking,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10113,S10113,2026-06-18 00:37:00,product_view>add_to_cart>checkout_start>exit,P0982,Fashion,3999,20,4.1,13,9597.6,3,346,UPI,0,0,Not Attempted,None,I need faster delivery,No
+C10114,S10114,2026-05-27 05:01:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0951,Accessories,59999,10,5.0,2,53999.1,1,448,Wallet,1,1,Failed,OTP Failure,Unable to complete payment,No
+C10115,S10115,2026-05-17 02:28:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0326,Books,3999,30,4.0,3,8397.9,3,291,Wallet,1,0,Success,None,,Yes
+C10116,S10116,2026-05-22 15:23:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0459,Books,59999,30,4.3,3,41999.3,1,99,Credit Card,1,0,Success,None,,Yes
+C10117,S10117,2026-05-19 17:25:00,product_view>product_compare>product_view>product_compare>exit,P0281,Fashion,39999,15,4.1,8,101997.45,3,0,Wallet,0,0,Not Attempted,None,Need more information about this product,No
+C10118,S10118,2026-01-28 19:32:00,product_view>product_compare>product_view>product_compare>exit,P0169,Accessories,9999,15,3.5,5,25497.45,3,0,Wallet,0,0,Not Attempted,None,I cannot decide between the products,No
+C10119,S10119,2026-01-08 04:18:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0477,Electronics,2499,0,4.7,15,7497.0,3,201,Wallet,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10120,S10120,2026-06-15 19:41:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0429,Beauty,24999,15,4.5,9,21249.15,1,81,Debit Card,1,0,Success,None,,Yes
+C10121,S10121,2026-04-03 04:24:00,search>product_view>add_to_cart>exit,P0140,Home,1499,25,4.5,8,3372.75,3,0,Credit Card,0,0,Not Attempted,None,,No
+C10122,S10122,2026-02-21 19:58:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0518,Grocery,3999,25,3.6,10,8997.75,3,202,Debit Card,1,0,Success,None,,Yes
+C10123,S10123,2026-05-04 19:53:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0390,Grocery,2499,25,4.9,10,3748.5,2,917,Credit Card,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10124,S10124,2026-01-24 19:23:00,search>product_view>product_compare>product_view>exit,P0417,Fashion,14999,15,3.3,6,38247.45,3,0,Net Banking,0,0,Not Attempted,None,Need more information about this product,No
+C10125,S10125,2026-02-26 13:27:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0319,Home,3999,30,4.4,8,2799.3,1,189,Debit Card,1,0,Success,None,,Yes
+C10126,S10126,2026-05-21 16:00:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0777,Electronics,3999,30,5.0,10,5598.6,2,257,Credit Card,1,0,Success,None,,Yes
+C10127,S10127,2026-04-25 01:31:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0838,Home,9999,0,3.6,7,29997.0,3,565,Wallet,3,3,Failed,OTP Failure,Payment failed twice,No
+C10128,S10128,2026-04-08 13:07:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0416,Beauty,9999,30,3.8,4,20997.9,3,437,Debit Card,3,3,Failed,OTP Failure,Payment failed twice,No
+C10129,S10129,2026-05-30 01:03:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0920,Beauty,24999,5,4.2,5,47498.1,2,276,UPI,1,0,Success,None,,Yes
+C10130,S10130,2026-04-05 06:02:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0391,Fashion,799,30,3.8,3,1677.9,3,269,UPI,1,0,Success,None,,Yes
+C10131,S10131,2026-03-24 11:00:00,product_view>add_to_cart>checkout_start>exit,P0127,Books,5999,0,3.2,10,5999.0,1,343,Debit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10132,S10132,2026-06-03 02:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0910,Books,999,5,4.1,1,1898.1,2,217,Net Banking,1,0,Success,None,,Yes
+C10133,S10133,2026-01-02 06:56:00,search>product_view>add_to_cart>checkout_start>exit,P0119,Fashion,2499,5,3.5,8,7122.15,3,301,Net Banking,0,0,Not Attempted,None,Delivery time is too long,No
+C10134,S10134,2026-01-23 12:21:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0344,Electronics,5999,25,4.4,10,4499.25,1,503,Wallet,3,3,Failed,Payment Gateway Error,Payment failed twice,No
+C10135,S10135,2026-05-12 03:22:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0398,Home,5999,0,3.6,10,17997.0,3,364,UPI,1,1,Failed,Payment Gateway Error,Transaction failed,No
+C10136,S10136,2026-04-03 16:32:00,search>product_view>add_to_cart>exit,P0499,Electronics,9999,0,5.0,7,19998.0,2,0,UPI,0,0,Not Attempted,None,Changed my mind,No
+C10137,S10137,2026-05-21 18:44:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0236,Books,499,10,3.7,9,1347.3,3,182,Net Banking,1,0,Success,None,,Yes
+C10138,S10138,2026-04-26 08:05:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0930,Home,999,0,3.9,8,999.0,1,298,UPI,1,0,Success,None,,Yes
+C10139,S10139,2026-02-26 18:44:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0934,Grocery,14999,15,4.5,5,38247.45,3,281,Debit Card,1,0,Success,None,,Yes
+C10140,S10140,2026-04-30 16:56:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0379,Books,799,30,3.4,6,1118.6,2,434,Debit Card,3,3,Failed,OTP Failure,Unable to complete payment,No
+C10141,S10141,2026-06-18 14:22:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0920,Sports,799,25,4.2,7,1797.75,3,86,Debit Card,1,0,Success,None,,Yes
+C10142,S10142,2026-01-15 21:49:00,search>product_view>add_to_cart>checkout_start>exit,P0776,Books,2499,10,4.8,12,4498.2,2,201,Net Banking,0,0,Not Attempted,None,Delivery time is too long,No
+C10143,S10143,2026-04-23 06:19:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0381,Grocery,39999,30,3.2,1,83997.9,3,233,Wallet,1,0,Success,None,,Yes
+C10144,S10144,2026-01-30 10:59:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0246,Electronics,24999,25,4.2,8,18749.25,1,158,Debit Card,1,0,Success,None,,Yes
+C10145,S10145,2026-06-23 04:17:00,product_view>add_to_cart>exit,P0719,Electronics,999,25,4.2,8,1498.5,2,0,Wallet,0,0,Not Attempted,None,,No
+C10146,S10146,2026-03-14 19:02:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0765,Books,2499,5,4.5,2,2374.05,1,90,Net Banking,1,0,Success,None,,Yes
+C10147,S10147,2026-02-17 23:43:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0820,Sports,9999,5,3.4,10,18998.1,2,175,Credit Card,1,0,Success,None,,Yes
+C10148,S10148,2026-02-01 18:20:00,search>product_view>add_to_cart>exit,P0189,Accessories,39999,5,3.4,6,113997.15,3,40,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10149,S10149,2026-05-25 19:42:00,product_view>product_compare>product_view>product_compare>exit,P0620,Books,1499,0,4.4,4,1499.0,1,0,Debit Card,0,0,Not Attempted,None,I cannot decide between the products,No
+C10150,S10150,2026-05-27 15:15:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0726,Home,799,0,4.3,5,2397.0,3,474,Net Banking,1,1,Failed,Insufficient Funds,Unable to complete payment,No
+C10151,S10151,2026-04-28 06:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0560,Fashion,9999,25,4.2,9,22497.75,3,188,Credit Card,1,0,Success,None,,Yes
+C10152,S10152,2026-06-16 02:57:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0951,Electronics,799,20,4.3,3,639.2,1,300,Credit Card,1,0,Success,None,,Yes
+C10153,S10153,2026-04-05 19:05:00,product_view>product_compare>add_to_cart>exit,P0966,Sports,799,10,3.7,4,2157.3,3,23,Debit Card,0,0,Not Attempted,None,Price is too high,No
+C10154,S10154,2026-04-19 01:39:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0275,Home,39999,20,4.2,10,95997.6,3,224,UPI,1,0,Success,None,,Yes
+C10155,S10155,2026-05-21 16:38:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0766,Sports,1499,30,4.3,10,3147.9,3,508,Wallet,2,2,Failed,OTP Failure,Payment failed twice,No
+C10156,S10156,2026-05-27 19:44:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0404,Grocery,9999,0,3.7,1,19998.0,2,215,Credit Card,1,0,Success,None,,Yes
+C10157,S10157,2026-01-27 11:41:00,product_view>add_to_cart>exit,P0982,Books,59999,10,5.0,6,53999.1,1,0,Wallet,0,0,Not Attempted,None,,No
+C10158,S10158,2026-01-23 15:18:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0560,Sports,1499,5,4.4,2,2848.1,2,268,Credit Card,1,0,Success,None,,Yes
+C10159,S10159,2026-03-01 22:35:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0294,Books,999,15,3.4,9,1698.3,2,438,UPI,2,2,Failed,Insufficient Funds,Payment failed twice,No
+C10160,S10160,2026-04-17 12:40:00,product_view>add_to_cart>checkout_start>exit,P0149,Books,499,10,4.5,7,1347.3,3,400,Wallet,0,0,Not Attempted,None,I need faster delivery,No
+C10161,S10161,2026-06-10 23:30:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0844,Sports,3999,30,3.6,7,5598.6,2,365,Wallet,3,3,Failed,Card Declined,Payment failed,No
+C10162,S10162,2026-03-12 15:59:00,search>product_view>add_to_cart>exit,P0882,Accessories,14999,5,4.5,10,14249.05,1,142,Net Banking,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10163,S10163,2026-05-18 18:29:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0303,Home,24999,20,4.7,14,19999.2,1,413,Debit Card,0,0,Not Attempted,None,I need faster delivery,No
+C10164,S10164,2026-04-21 16:47:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0435,Home,24999,10,3.6,3,67497.3,3,440,Debit Card,3,3,Failed,OTP Failure,Transaction failed,No
+C10165,S10165,2026-02-24 21:48:00,search>product_view>add_to_cart>exit,P0935,Accessories,499,10,4.6,6,898.2,2,67,UPI,0,0,Not Attempted,None,Price is too high,No
+C10166,S10166,2026-05-12 15:50:00,product_view>product_compare>add_to_cart>exit,P0697,Electronics,9999,0,4.3,9,29997.0,3,28,Credit Card,0,0,Not Attempted,None,Price is too high,No
+C10167,S10167,2026-01-04 18:44:00,product_view>product_compare>add_to_cart>exit,P0421,Accessories,5999,10,4.6,7,10798.2,2,15,Net Banking,0,0,Not Attempted,None,Price is too high,No
+C10168,S10168,2026-04-05 18:09:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0674,Beauty,3999,25,5.0,12,5998.5,2,361,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10169,S10169,2026-04-22 09:27:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0296,Accessories,1499,10,4.0,9,2698.2,2,240,Credit Card,1,0,Success,None,,Yes
+C10170,S10170,2026-03-31 08:29:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0591,Books,3999,20,3.7,5,9597.6,3,257,Net Banking,1,0,Success,None,,Yes
+C10171,S10171,2026-05-27 19:25:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0397,Home,499,10,3.6,2,898.2,2,111,Net Banking,1,0,Success,None,,Yes
+C10172,S10172,2026-06-01 01:22:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0675,Sports,59999,10,3.7,3,161997.3,3,231,Credit Card,1,0,Success,None,,Yes
+C10173,S10173,2026-06-15 02:48:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0753,Beauty,1499,0,4.1,2,4497.0,3,461,Credit Card,1,1,Failed,OTP Failure,Payment gateway is not working,No
+C10174,S10174,2026-03-29 06:00:00,product_view>product_compare>add_to_cart>exit,P0874,Beauty,2499,10,4.3,5,2249.1,1,9,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10175,S10175,2026-03-18 09:46:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0137,Home,5999,30,4.3,8,12597.9,3,205,UPI,1,0,Success,None,,Yes
+C10176,S10176,2026-04-21 01:35:00,product_view>add_to_cart>checkout_start>exit,P0443,Fashion,2499,15,4.6,10,2124.15,1,349,Debit Card,0,0,Not Attempted,None,I need faster delivery,No
+C10177,S10177,2026-05-14 10:18:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0763,Accessories,2499,25,4.1,3,3748.5,2,216,Credit Card,1,0,Success,None,,Yes
+C10178,S10178,2026-06-06 04:33:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0946,Grocery,5999,20,4.9,6,14397.6,3,142,Credit Card,1,0,Success,None,,Yes
+C10179,S10179,2026-06-20 16:41:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0106,Beauty,2499,15,4.0,4,4248.3,2,473,Wallet,1,1,Failed,Card Declined,Unable to complete payment,No
+C10180,S10180,2026-05-07 10:45:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0163,Beauty,39999,0,5.0,8,79998.0,2,90,Debit Card,1,0,Success,None,,Yes
+C10181,S10181,2026-04-27 14:34:00,search>product_view>add_to_cart>exit,P0476,Sports,24999,5,4.4,4,47498.1,2,0,Wallet,0,0,Not Attempted,None,,No
+C10182,S10182,2026-04-11 07:38:00,search>product_view>product_compare>product_view>exit,P0875,Accessories,14999,30,3.6,4,31497.9,3,0,Wallet,0,0,Not Attempted,None,Need more information about this product,No
+C10183,S10183,2026-01-15 13:14:00,product_view>add_to_cart>checkout_start>exit,P0163,Fashion,14999,20,3.5,14,11999.2,1,285,Wallet,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10184,S10184,2026-01-17 21:19:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0928,Accessories,499,15,4.4,14,848.3,2,337,Wallet,0,0,Not Attempted,None,Delivery is too late,No
+C10185,S10185,2026-03-14 09:55:00,product_view>add_to_cart>checkout_start>exit,P0936,Sports,499,25,4.0,15,374.25,1,215,UPI,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10186,S10186,2026-01-07 02:39:00,product_view>product_compare>product_view>product_compare>exit,P0518,Sports,999,30,4.5,3,2097.9,3,0,Net Banking,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10187,S10187,2026-05-05 14:53:00,product_view>add_to_cart>exit,P0769,Home,3999,0,4.4,3,7998.0,2,0,Credit Card,0,0,Not Attempted,None,,No
+C10188,S10188,2026-06-28 11:05:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0574,Sports,39999,25,4.1,9,59998.5,2,259,Net Banking,2,2,Failed,Insufficient Funds,Payment failed,No
+C10189,S10189,2026-01-07 04:45:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0729,Grocery,499,5,3.6,4,1422.15,3,240,Wallet,1,0,Success,None,,Yes
+C10190,S10190,2026-06-09 02:45:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0350,Electronics,59999,0,3.3,7,179997.0,3,328,Credit Card,1,1,Failed,Payment Gateway Error,Unable to complete payment,No
+C10191,S10191,2026-04-16 11:01:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0342,Books,2499,5,3.9,9,4748.1,2,285,Wallet,1,0,Success,None,,Yes
+C10192,S10192,2026-05-15 04:11:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0741,Home,39999,15,4.6,9,67998.3,2,393,Debit Card,2,2,Failed,Insufficient Funds,Unable to complete payment,No
+C10193,S10193,2026-03-10 20:46:00,search>product_view>add_to_cart>checkout_start>exit,P0872,Home,14999,15,4.2,4,25498.3,2,1022,UPI,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10194,S10194,2026-04-12 18:49:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0497,Home,1499,10,3.4,4,1349.1,1,245,UPI,1,0,Success,None,,Yes
+C10195,S10195,2026-06-01 07:43:00,search>product_view>add_to_cart>checkout_start>exit,P0152,Beauty,2499,15,4.2,10,2124.15,1,286,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10196,S10196,2026-02-25 12:38:00,product_view>product_compare>product_view>product_compare>exit,P0316,Electronics,1499,25,4.3,2,2248.5,2,0,Wallet,0,0,Not Attempted,None,Product specifications are confusing,No
+C10197,S10197,2026-04-11 20:04:00,search>product_view>add_to_cart>checkout_start>exit,P0894,Books,2499,15,3.6,15,4248.3,2,418,Debit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10198,S10198,2026-05-27 11:33:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0879,Accessories,3999,5,4.2,6,3799.05,1,126,Credit Card,1,0,Success,None,,Yes
+C10199,S10199,2026-04-12 01:27:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0402,Grocery,999,5,4.1,6,2847.15,3,235,Wallet,1,0,Success,None,,Yes
+C10200,S10200,2026-03-03 18:50:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0881,Sports,9999,25,3.5,8,22497.75,3,459,Credit Card,2,2,Failed,Insufficient Funds,Transaction failed,No
+C10201,S10201,2026-04-28 04:06:00,product_view>add_to_cart>exit,P0636,Electronics,499,30,4.3,2,1047.9,3,0,Net Banking,0,0,Not Attempted,None,,No
+C10202,S10202,2026-02-12 11:08:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0824,Fashion,999,0,4.4,14,1998.0,2,429,Wallet,0,0,Not Attempted,None,Delivery is too late,No
+C10203,S10203,2026-01-02 12:53:00,product_view>add_to_cart>checkout_start>exit,P0112,Grocery,499,20,4.7,9,798.4,2,229,Net Banking,0,0,Not Attempted,None,I need faster delivery,No
+C10204,S10204,2026-02-14 04:48:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0734,Beauty,14999,10,4.7,6,26998.2,2,204,Net Banking,1,0,Success,None,,Yes
+C10205,S10205,2026-02-14 14:35:00,search>product_view>add_to_cart>exit,P0407,Beauty,39999,5,3.3,2,113997.15,3,141,Net Banking,0,0,Not Attempted,None,I found a cheaper product,No
+C10206,S10206,2026-01-11 13:10:00,search>product_view>add_to_cart>checkout_start>exit,P0819,Electronics,999,0,3.6,8,2997.0,3,643,UPI,0,0,Not Attempted,None,Checkout is complicated,No
+C10207,S10207,2026-02-08 19:41:00,product_view>add_to_cart>checkout_start>exit,P0377,Accessories,499,0,4.4,5,1497.0,3,812,Debit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10208,S10208,2026-05-18 06:38:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0178,Grocery,2499,5,4.4,10,4748.1,2,95,Net Banking,1,0,Success,None,,Yes
+C10209,S10209,2026-05-25 05:44:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0612,Fashion,59999,10,4.4,1,53999.1,1,212,Wallet,1,0,Success,None,,Yes
+C10210,S10210,2026-03-14 13:13:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0130,Books,39999,10,5.0,8,71998.2,2,528,Net Banking,3,3,Failed,OTP Failure,Payment failed,No
+C10211,S10211,2026-05-21 21:39:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0917,Sports,1499,25,4.4,2,1124.25,1,159,Credit Card,1,0,Success,None,,Yes
+C10212,S10212,2026-02-27 23:35:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0209,Books,799,0,4.7,5,1598.0,2,400,UPI,2,2,Failed,Payment Gateway Error,Transaction failed,No
+C10213,S10213,2026-04-04 14:53:00,search>product_view>add_to_cart>checkout_start>exit,P0205,Grocery,499,0,4.6,7,1497.0,3,391,Net Banking,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10214,S10214,2026-05-23 04:14:00,search>product_view>add_to_cart>checkout_start>exit,P0842,Fashion,14999,5,4.5,11,42747.15,3,317,Credit Card,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10215,S10215,2026-01-27 21:35:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0271,Fashion,5999,10,3.9,7,5399.1,1,220,Credit Card,1,0,Success,None,,Yes
+C10216,S10216,2026-04-01 14:11:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0568,Beauty,799,5,4.5,5,1518.1,2,172,Net Banking,1,0,Success,None,,Yes
+C10217,S10217,2026-03-03 06:29:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0935,Grocery,39999,20,3.7,3,95997.6,3,161,Debit Card,1,0,Success,None,,Yes
+C10218,S10218,2026-06-26 16:25:00,search>product_view>add_to_cart>exit,P0398,Books,59999,25,4.0,8,44999.25,1,0,Debit Card,0,0,Not Attempted,None,,No
+C10219,S10219,2026-06-20 00:15:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0706,Beauty,14999,5,3.8,9,42747.15,3,264,Credit Card,1,0,Success,None,,Yes
+C10220,S10220,2026-02-23 08:50:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0938,Fashion,5999,25,4.1,8,8998.5,2,168,Credit Card,1,0,Success,None,,Yes
+C10221,S10221,2026-05-24 23:31:00,product_view>add_to_cart>checkout_start>exit,P0175,Grocery,9999,20,5.0,15,23997.6,3,364,Net Banking,0,0,Not Attempted,None,Delivery is too late,No
+C10222,S10222,2026-01-21 05:50:00,search>product_view>add_to_cart>exit,P0773,Beauty,39999,5,3.1,3,37999.05,1,27,Net Banking,0,0,Not Attempted,None,Too expensive,No
+C10223,S10223,2026-01-19 06:49:00,search>product_view>add_to_cart>checkout_start>exit,P0327,Sports,14999,25,4.5,12,33747.75,3,417,Net Banking,0,0,Not Attempted,None,I need faster delivery,No
+C10224,S10224,2026-03-05 03:11:00,search>product_view>add_to_cart>exit,P0594,Electronics,799,10,3.2,7,719.1,1,0,Credit Card,0,0,Not Attempted,None,,No
+C10225,S10225,2026-05-24 02:31:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0633,Beauty,9999,10,3.8,8,26997.3,3,71,UPI,1,0,Success,None,,Yes
+C10226,S10226,2026-05-28 19:45:00,product_view>add_to_cart>exit,P0123,Fashion,3999,10,4.7,2,3599.1,1,84,Credit Card,0,0,Not Attempted,None,I found a cheaper product,No
+C10227,S10227,2026-06-24 19:35:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0337,Accessories,5999,25,4.1,3,13497.75,3,217,UPI,1,0,Success,None,,Yes
+C10228,S10228,2026-06-11 02:18:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0560,Beauty,24999,15,3.5,7,21249.15,1,86,UPI,1,0,Success,None,,Yes
+C10229,S10229,2026-05-26 21:04:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0474,Home,3999,5,3.7,8,11397.15,3,159,Debit Card,1,0,Success,None,,Yes
+C10230,S10230,2026-04-22 14:50:00,search>product_view>add_to_cart>checkout_start>exit,P0701,Grocery,799,10,4.5,6,2157.3,3,686,Debit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10231,S10231,2026-02-27 08:19:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0344,Fashion,2499,0,3.7,3,2499.0,1,250,Net Banking,3,3,Failed,OTP Failure,Payment gateway is not working,No
+C10232,S10232,2026-02-04 03:34:00,search>product_view>add_to_cart>checkout_start>exit,P0750,Accessories,14999,25,4.2,12,22498.5,2,497,Credit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10233,S10233,2026-06-07 21:31:00,product_view>product_compare>product_view>product_compare>exit,P0109,Books,9999,5,4.1,4,28497.15,3,0,Net Banking,0,0,Not Attempted,None,I cannot decide between the products,No
+C10234,S10234,2026-03-31 07:09:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0184,Home,24999,0,3.7,4,49998.0,2,259,Debit Card,1,0,Success,None,,Yes
+C10235,S10235,2026-03-25 14:04:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0662,Accessories,14999,0,5.0,10,44997.0,3,172,UPI,1,0,Success,None,,Yes
+C10236,S10236,2026-04-10 19:03:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0535,Beauty,799,25,4.4,4,599.25,1,172,Debit Card,1,0,Success,None,,Yes
+C10237,S10237,2026-06-07 20:30:00,product_view>product_compare>add_to_cart>exit,P0894,Fashion,1499,0,3.0,10,4497.0,3,35,Net Banking,0,0,Not Attempted,None,Price is too high,No
+C10238,S10238,2026-05-29 10:21:00,search>product_view>add_to_cart>checkout_start>exit,P0924,Beauty,499,20,4.2,11,1197.6,3,473,Debit Card,0,0,Not Attempted,None,Delivery time is too long,No
+C10239,S10239,2026-06-23 17:05:00,search>product_view>add_to_cart>checkout_start>exit,P0238,Fashion,5999,0,3.7,5,5999.0,1,929,Credit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10240,S10240,2026-05-19 22:55:00,product_view>product_compare>add_to_cart>exit,P0601,Grocery,999,5,4.6,5,1898.1,2,71,UPI,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10241,S10241,2026-03-25 02:35:00,product_view>product_compare>product_view>product_compare>exit,P0435,Accessories,24999,0,3.7,2,49998.0,2,0,Wallet,0,0,Not Attempted,None,Product specifications are confusing,No
+C10242,S10242,2026-04-01 09:26:00,product_view>add_to_cart>checkout_start>exit,P0430,Sports,2499,10,4.0,7,6747.3,3,500,UPI,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10243,S10243,2026-01-04 07:08:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0978,Fashion,999,15,4.4,8,1698.3,2,137,Credit Card,1,0,Success,None,,Yes
+C10244,S10244,2026-01-30 06:34:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0195,Sports,39999,10,4.6,5,107997.3,3,138,Net Banking,1,0,Success,None,,Yes
+C10245,S10245,2026-05-13 11:53:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0539,Beauty,39999,0,3.4,2,79998.0,2,192,Wallet,1,0,Success,None,,Yes
+C10246,S10246,2026-05-05 02:53:00,search>product_view>product_compare>product_view>exit,P0109,Accessories,499,25,3.9,6,748.5,2,0,UPI,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10247,S10247,2026-01-20 02:53:00,search>product_view>product_compare>product_view>exit,P0476,Books,2499,5,3.8,7,2374.05,1,0,Wallet,0,0,Not Attempted,None,Product specifications are confusing,No
+C10248,S10248,2026-03-22 10:49:00,product_view>add_to_cart>exit,P0839,Books,1499,25,3.7,3,3372.75,3,0,UPI,0,0,Not Attempted,None,Changed my mind,No
+C10249,S10249,2026-04-18 15:53:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0459,Grocery,5999,10,5.0,3,16197.3,3,213,Wallet,1,0,Success,None,,Yes
+C10250,S10250,2026-05-12 14:52:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0897,Sports,59999,0,4.3,5,179997.0,3,225,Net Banking,1,0,Success,None,,Yes
+C10251,S10251,2026-01-11 06:24:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0606,Beauty,5999,0,3.4,4,17997.0,3,342,UPI,1,1,Failed,OTP Failure,Transaction failed,No
+C10252,S10252,2026-03-18 22:46:00,product_view>add_to_cart>exit,P0659,Books,39999,5,4.6,8,37999.05,1,0,UPI,0,0,Not Attempted,None,Changed my mind,No
+C10253,S10253,2026-06-18 06:48:00,product_view>product_compare>add_to_cart>exit,P0908,Electronics,5999,0,5.0,5,17997.0,3,137,Net Banking,0,0,Not Attempted,None,Price is too high,No
+C10254,S10254,2026-02-20 20:16:00,product_view>product_compare>add_to_cart>exit,P0417,Fashion,799,20,4.7,4,639.2,1,0,Net Banking,0,0,Not Attempted,None,,No
+C10255,S10255,2026-06-02 06:06:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0417,Fashion,59999,15,3.3,4,50999.15,1,215,Net Banking,1,0,Success,None,,Yes
+C10256,S10256,2026-01-11 08:25:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0782,Sports,59999,25,3.8,3,134997.75,3,187,UPI,1,0,Success,None,,Yes
+C10257,S10257,2026-06-23 19:47:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0635,Books,14999,30,4.8,5,10499.3,1,145,UPI,1,0,Success,None,,Yes
+C10258,S10258,2026-05-28 06:18:00,search>product_view>add_to_cart>exit,P0378,Grocery,14999,10,3.7,5,40497.3,3,14,Net Banking,0,0,Not Attempted,None,I found a cheaper product,No
+C10259,S10259,2026-06-06 18:36:00,product_view>add_to_cart>checkout_start>exit,P0476,Home,999,10,4.3,2,2697.3,3,645,Wallet,0,0,Not Attempted,None,Checkout took too long,No
+C10260,S10260,2026-02-14 20:27:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0583,Electronics,3999,15,4.5,3,3399.15,1,142,Net Banking,1,0,Success,None,,Yes
+C10261,S10261,2026-02-15 12:40:00,product_view>add_to_cart>checkout_start>exit,P0837,Grocery,3999,10,3.6,9,3599.1,1,444,UPI,0,0,Not Attempted,None,Delivery is too late,No
+C10262,S10262,2026-06-24 00:26:00,product_view>product_compare>product_view>product_compare>exit,P0170,Grocery,9999,30,4.1,5,13998.6,2,0,Wallet,0,0,Not Attempted,None,Product specifications are confusing,No
+C10263,S10263,2026-02-23 09:59:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0857,Sports,24999,5,2.3,8,47498.1,2,257,Wallet,1,1,Failed,OTP Failure,Payment failed,No
+C10264,S10264,2026-02-12 17:58:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0751,Books,59999,0,3.5,6,179997.0,3,112,Debit Card,1,0,Success,None,,Yes
+C10265,S10265,2026-04-07 18:47:00,product_view>product_compare>add_to_cart>exit,P0529,Beauty,9999,5,4.0,3,9499.05,1,95,Wallet,0,0,Not Attempted,None,I found a cheaper product,No
+C10266,S10266,2026-06-27 17:53:00,search>product_view>add_to_cart>exit,P0694,Fashion,799,0,3.4,3,1598.0,2,33,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10267,S10267,2026-02-23 10:21:00,product_view>add_to_cart>exit,P0971,Sports,3999,5,5.0,7,11397.15,3,19,Net Banking,0,0,Not Attempted,None,Price is too high,No
+C10268,S10268,2026-01-26 02:40:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0259,Fashion,799,5,3.3,8,1518.1,2,411,Debit Card,2,2,Failed,OTP Failure,Unable to complete payment,No
+C10269,S10269,2026-06-05 12:33:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0192,Fashion,999,30,3.9,5,2097.9,3,751,Credit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10270,S10270,2026-05-10 19:05:00,product_view>product_compare>add_to_cart>exit,P0464,Beauty,5999,5,4.2,1,11398.1,2,140,Net Banking,0,0,Not Attempted,None,Price is too high,No
+C10271,S10271,2026-01-18 13:51:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0204,Accessories,999,0,4.9,1,999.0,1,235,Net Banking,1,0,Success,None,,Yes
+C10272,S10272,2026-04-26 01:48:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0696,Fashion,24999,10,3.3,2,22499.1,1,83,Net Banking,1,0,Success,None,,Yes
+C10273,S10273,2026-06-15 02:20:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0225,Books,499,15,4.7,1,1272.45,3,67,Net Banking,1,0,Success,None,,Yes
+C10274,S10274,2026-03-12 00:10:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0276,Grocery,3999,5,4.1,3,7598.1,2,217,Wallet,1,0,Success,None,,Yes
+C10275,S10275,2026-02-15 01:51:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0610,Sports,5999,20,3.6,8,9598.4,2,224,Net Banking,1,0,Success,None,,Yes
+C10276,S10276,2026-06-11 09:06:00,search>product_view>add_to_cart>exit,P0745,Beauty,14999,30,4.4,1,31497.9,3,0,Wallet,0,0,Not Attempted,None,Just browsing,No
+C10277,S10277,2026-03-13 00:51:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0284,Sports,499,10,4.2,10,898.2,2,256,Wallet,1,0,Success,None,,Yes
+C10278,S10278,2026-04-17 15:29:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0263,Beauty,799,5,3.8,4,2277.15,3,150,Wallet,1,0,Success,None,,Yes
+C10279,S10279,2026-06-20 13:58:00,search>product_view>product_compare>product_view>exit,P0280,Home,1499,20,4.1,6,3597.6,3,0,UPI,0,0,Not Attempted,None,Product specifications are confusing,No
+C10280,S10280,2026-04-13 20:15:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0956,Beauty,9999,20,3.9,5,7999.2,1,116,Credit Card,1,0,Success,None,,Yes
+C10281,S10281,2026-01-04 23:04:00,search>product_view>product_compare>product_view>exit,P0100,Accessories,3999,20,4.2,4,6398.4,2,0,UPI,0,0,Not Attempted,None,Product specifications are confusing,No
+C10282,S10282,2026-05-22 07:15:00,search>product_view>add_to_cart>exit,P0966,Fashion,14999,30,4.5,6,20998.6,2,0,UPI,0,0,Not Attempted,None,Will buy later,No
+C10283,S10283,2026-06-27 23:36:00,product_view>add_to_cart>exit,P0849,Home,5999,5,5.0,8,5699.05,1,150,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10284,S10284,2026-03-11 05:11:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0851,Sports,59999,10,3.4,3,53999.1,1,106,Wallet,1,0,Success,None,,Yes
+C10285,S10285,2026-04-20 23:52:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0928,Books,24999,5,5.0,10,47498.1,2,148,UPI,1,0,Success,None,,Yes
+C10286,S10286,2026-06-29 04:04:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0271,Books,39999,0,3.0,6,79998.0,2,311,UPI,1,1,Failed,Bank Timeout,Payment failed,No
+C10287,S10287,2026-03-12 14:11:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0850,Accessories,5999,5,4.0,7,11398.1,2,425,Net Banking,3,3,Failed,Insufficient Funds,Payment failed twice,No
+C10288,S10288,2026-03-24 11:42:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0918,Fashion,499,10,4.4,1,449.1,1,101,Credit Card,1,0,Success,None,,Yes
+C10289,S10289,2026-05-14 14:05:00,product_view>product_compare>add_to_cart>exit,P0660,Fashion,799,10,4.3,10,1438.2,2,0,Credit Card,0,0,Not Attempted,None,,No
+C10290,S10290,2026-01-29 22:23:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0203,Electronics,3999,5,3.8,4,11397.15,3,301,Debit Card,1,1,Failed,Bank Timeout,Payment gateway is not working,No
+C10291,S10291,2026-04-15 10:06:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0257,Accessories,499,10,4.0,1,898.2,2,193,Credit Card,1,1,Failed,Insufficient Funds,Unable to complete payment,No
+C10292,S10292,2026-06-28 04:49:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0584,Fashion,799,10,3.8,7,2157.3,3,274,Wallet,2,2,Failed,OTP Failure,Unable to complete payment,No
+C10293,S10293,2026-02-04 07:11:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0145,Accessories,2499,15,3.8,8,4248.3,2,230,Credit Card,1,0,Success,None,,Yes
+C10294,S10294,2026-01-18 22:30:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0784,Fashion,3999,30,4.6,9,8397.9,3,599,UPI,3,3,Failed,OTP Failure,Transaction failed,No
+C10295,S10295,2026-05-06 09:50:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0686,Accessories,1499,15,4.3,5,3822.45,3,264,Wallet,1,0,Success,None,,Yes
+C10296,S10296,2026-04-15 08:51:00,product_view>add_to_cart>exit,P0223,Home,9999,5,3.7,3,9499.05,1,0,Net Banking,0,0,Not Attempted,None,,No
+C10297,S10297,2026-03-21 14:15:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0942,Beauty,39999,5,4.6,10,113997.15,3,161,Net Banking,1,0,Success,None,,Yes
+C10298,S10298,2026-04-11 19:57:00,search>product_view>add_to_cart>exit,P0977,Books,2499,20,4.3,8,1999.2,1,0,Wallet,0,0,Not Attempted,None,Will buy later,No
+C10299,S10299,2026-01-28 07:29:00,search>product_view>product_compare>product_view>exit,P0208,Fashion,24999,30,4.5,2,52497.9,3,0,Debit Card,0,0,Not Attempted,None,I cannot decide between the products,No
+C10300,S10300,2026-01-08 03:41:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0382,Home,5999,5,4.4,12,17097.15,3,301,Net Banking,0,0,Not Attempted,None,Delivery is too late,No
+C10301,S10301,2026-05-17 02:13:00,search>product_view>product_compare>product_view>exit,P0375,Accessories,3999,0,3.6,6,7998.0,2,0,Net Banking,0,0,Not Attempted,None,Product specifications are confusing,No
+C10302,S10302,2026-02-25 00:49:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0892,Accessories,3999,10,3.8,13,3599.1,1,428,Credit Card,0,0,Not Attempted,None,Delivery time is too long,No
+C10303,S10303,2026-05-30 19:04:00,product_view>add_to_cart>exit,P0627,Electronics,999,0,4.5,5,1998.0,2,49,Wallet,0,0,Not Attempted,None,Price is too high,No
+C10304,S10304,2026-06-02 16:48:00,search>product_view>add_to_cart>exit,P0355,Electronics,499,15,4.4,1,1272.45,3,0,Debit Card,0,0,Not Attempted,None,,No
+C10305,S10305,2026-04-27 00:08:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0797,Fashion,499,5,4.1,6,948.1,2,359,Wallet,2,2,Failed,Insufficient Funds,Unable to complete payment,No
+C10306,S10306,2026-05-17 16:15:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0391,Fashion,499,15,4.2,1,1272.45,3,112,Credit Card,1,0,Success,None,,Yes
+C10307,S10307,2026-02-19 07:38:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0625,Grocery,499,30,4.8,1,349.3,1,309,UPI,3,3,Failed,Card Declined,Unable to complete payment,No
+C10308,S10308,2026-03-19 11:38:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0972,Grocery,3999,15,3.8,5,6798.3,2,86,Net Banking,1,0,Success,None,,Yes
+C10309,S10309,2026-01-02 16:06:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0674,Books,39999,20,4.4,10,95997.6,3,130,UPI,1,0,Success,None,,Yes
+C10310,S10310,2026-04-27 22:48:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0982,Books,2499,10,4.0,5,6747.3,3,229,Wallet,1,0,Success,None,,Yes
+C10311,S10311,2026-02-28 12:17:00,product_view>product_compare>add_to_cart>exit,P0838,Home,499,25,4.0,8,748.5,2,0,Net Banking,0,0,Not Attempted,None,Will buy later,No
+C10312,S10312,2026-03-04 19:19:00,product_view>add_to_cart>exit,P0802,Beauty,14999,25,4.7,8,33747.75,3,0,Debit Card,0,0,Not Attempted,None,,No
+C10313,S10313,2026-06-09 21:27:00,search>product_view>product_compare>product_view>exit,P0400,Home,799,15,4.6,3,2037.45,3,0,Debit Card,0,0,Not Attempted,None,Need more information about this product,No
+C10314,S10314,2026-02-10 23:44:00,search>product_view>add_to_cart>checkout_start>exit,P0530,Sports,3999,10,4.5,8,7198.2,2,279,UPI,0,0,Not Attempted,None,Delivery is too late,No
+C10315,S10315,2026-06-08 06:09:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0642,Grocery,2499,15,4.8,1,2124.15,1,1183,Debit Card,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10316,S10316,2026-01-27 09:45:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0983,Books,59999,5,4.1,2,170997.15,3,411,UPI,2,2,Failed,Insufficient Funds,Payment failed twice,No
+C10317,S10317,2026-04-16 05:48:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0601,Home,799,5,4.5,10,1518.1,2,182,Net Banking,1,1,Failed,Payment Gateway Error,Payment failed twice,No
+C10318,S10318,2026-05-14 08:17:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0114,Books,3999,30,3.9,9,8397.9,3,237,Credit Card,1,0,Success,None,,Yes
+C10319,S10319,2026-06-09 23:36:00,search>product_view>add_to_cart>checkout_start>exit,P0419,Books,999,0,4.3,11,1998.0,2,413,UPI,0,0,Not Attempted,None,Delivery time is too long,No
+C10320,S10320,2026-03-21 06:42:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0450,Home,9999,10,4.0,4,17998.2,2,93,Credit Card,1,0,Success,None,,Yes
+C10321,S10321,2026-02-08 18:42:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0703,Electronics,14999,5,4.2,2,42747.15,3,499,Debit Card,1,1,Failed,Payment Gateway Error,Payment failed,No
+C10322,S10322,2026-05-01 20:11:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0769,Fashion,499,0,4.4,2,998.0,2,539,Debit Card,1,1,Failed,Insufficient Funds,Payment failed,No
+C10323,S10323,2026-02-25 03:35:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0777,Grocery,799,25,3.6,9,1797.75,3,244,UPI,1,0,Success,None,,Yes
+C10324,S10324,2026-04-23 18:45:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0389,Fashion,799,30,5.0,2,1677.9,3,363,Wallet,3,3,Failed,OTP Failure,Unable to complete payment,No
+C10325,S10325,2026-01-30 12:40:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0661,Electronics,9999,5,3.5,8,9499.05,1,273,UPI,1,0,Success,None,,Yes
+C10326,S10326,2026-04-15 20:30:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0252,Accessories,799,30,3.4,9,1677.9,3,135,Credit Card,1,0,Success,None,,Yes
+C10327,S10327,2026-02-18 09:58:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0151,Accessories,799,30,4.7,3,1118.6,2,718,Debit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10328,S10328,2026-06-05 07:09:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0109,Electronics,999,25,4.5,3,1498.5,2,268,UPI,1,0,Success,None,,Yes
+C10329,S10329,2026-03-04 17:22:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0216,Home,5999,15,4.4,8,10198.3,2,93,Credit Card,1,0,Success,None,,Yes
+C10330,S10330,2026-05-08 01:36:00,product_view>add_to_cart>exit,P0964,Electronics,999,0,4.4,7,1998.0,2,0,Net Banking,0,0,Not Attempted,None,,No
+C10331,S10331,2026-05-23 04:13:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0726,Books,499,30,4.1,3,698.6,2,212,Net Banking,2,2,Failed,Card Declined,Payment failed,No
+C10332,S10332,2026-05-09 14:18:00,search>product_view>add_to_cart>exit,P0785,Beauty,3999,5,3.6,9,11397.15,3,98,Credit Card,0,0,Not Attempted,None,Price is too high,No
+C10333,S10333,2026-06-03 01:47:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0111,Electronics,39999,5,4.1,9,75998.1,2,846,Net Banking,0,0,Not Attempted,None,Too many checkout steps,No
+C10334,S10334,2026-06-26 22:37:00,product_view>product_compare>add_to_cart>exit,P0151,Sports,14999,5,3.7,9,28498.1,2,114,Net Banking,0,0,Not Attempted,None,Too expensive,No
+C10335,S10335,2026-06-06 06:29:00,search>product_view>product_compare>product_view>exit,P0557,Accessories,3999,0,4.6,8,3999.0,1,0,Net Banking,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10336,S10336,2026-05-31 16:27:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0910,Fashion,24999,20,4.0,5,59997.6,3,972,Net Banking,0,0,Not Attempted,None,Checkout took too long,No
+C10337,S10337,2026-05-29 23:43:00,search>product_view>product_compare>product_view>exit,P0964,Beauty,9999,10,3.6,9,26997.3,3,0,Debit Card,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10338,S10338,2026-05-19 13:31:00,product_view>add_to_cart>checkout_start>exit,P0102,Beauty,3999,10,3.9,14,7198.2,2,389,Credit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10339,S10339,2026-02-16 15:00:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0292,Beauty,799,30,4.3,7,559.3,1,297,Net Banking,1,0,Success,None,,Yes
+C10340,S10340,2026-04-26 14:40:00,product_view>product_compare>add_to_cart>exit,P0890,Fashion,9999,15,3.8,10,8499.15,1,0,Wallet,0,0,Not Attempted,None,,No
+C10341,S10341,2026-06-03 00:50:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0620,Accessories,999,25,3.6,10,749.25,1,285,Wallet,1,0,Success,None,,Yes
+C10342,S10342,2026-02-28 22:09:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0528,Grocery,24999,25,4.2,4,37498.5,2,165,Credit Card,1,0,Success,None,,Yes
+C10343,S10343,2026-04-21 00:28:00,product_view>product_compare>add_to_cart>exit,P0963,Sports,59999,10,4.2,6,161997.3,3,74,Credit Card,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10344,S10344,2026-06-18 00:44:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0827,Home,39999,5,3.8,12,113997.15,3,425,UPI,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10345,S10345,2026-05-04 01:48:00,product_view>add_to_cart>checkout_start>exit,P0998,Sports,5999,30,3.8,7,4199.3,1,316,UPI,0,0,Not Attempted,None,I need faster delivery,No
+C10346,S10346,2026-06-29 09:07:00,search>product_view>add_to_cart>exit,P0799,Sports,2499,5,4.2,1,4748.1,2,26,UPI,0,0,Not Attempted,None,Price is too high,No
+C10347,S10347,2026-05-16 11:39:00,search>product_view>add_to_cart>exit,P0343,Grocery,14999,10,3.3,5,13499.1,1,141,Net Banking,0,0,Not Attempted,None,Too expensive,No
+C10348,S10348,2026-01-03 16:38:00,search>product_view>add_to_cart>checkout_start>exit,P0307,Sports,24999,30,3.3,8,52497.9,3,801,Wallet,0,0,Not Attempted,None,Checkout is complicated,No
+C10349,S10349,2026-02-23 21:16:00,product_view>add_to_cart>exit,P0281,Accessories,39999,0,3.7,3,119997.0,3,0,Net Banking,0,0,Not Attempted,None,,No
+C10350,S10350,2026-04-12 15:48:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0233,Sports,999,20,4.0,5,1598.4,2,212,Credit Card,1,0,Success,None,,Yes
+C10351,S10351,2026-01-10 14:11:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0602,Sports,24999,20,4.3,6,59997.6,3,193,Credit Card,1,0,Success,None,,Yes
+C10352,S10352,2026-01-13 17:52:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0525,Home,14999,20,4.9,7,11999.2,1,152,Debit Card,1,0,Success,None,,Yes
+C10353,S10353,2026-02-23 18:38:00,search>product_view>add_to_cart>exit,P0870,Beauty,24999,20,4.6,8,59997.6,3,0,Debit Card,0,0,Not Attempted,None,Will buy later,No
+C10354,S10354,2026-06-24 21:29:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0798,Electronics,3999,15,4.0,2,10197.45,3,443,Wallet,3,3,Failed,OTP Failure,Payment gateway is not working,No
+C10355,S10355,2026-01-09 07:35:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0767,Sports,1499,10,4.1,9,1349.1,1,220,Wallet,1,0,Success,None,,Yes
+C10356,S10356,2026-01-13 06:03:00,search>product_view>add_to_cart>checkout_start>exit,P0786,Beauty,39999,30,3.5,4,55998.6,2,1045,Wallet,0,0,Not Attempted,None,Checkout took too long,No
+C10357,S10357,2026-05-17 07:12:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0124,Home,9999,25,4.1,6,7499.25,1,78,Debit Card,1,0,Success,None,,Yes
+C10358,S10358,2026-04-16 00:02:00,product_view>add_to_cart>exit,P0364,Beauty,5999,10,3.9,8,10798.2,2,136,Net Banking,0,0,Not Attempted,None,Too expensive,No
+C10359,S10359,2026-04-28 02:25:00,product_view>product_compare>add_to_cart>exit,P0874,Fashion,59999,5,4.3,1,56999.05,1,77,UPI,0,0,Not Attempted,None,Too expensive,No
+C10360,S10360,2026-02-21 13:58:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0490,Accessories,5999,30,3.6,1,12597.9,3,331,Net Banking,3,3,Failed,Insufficient Funds,Unable to complete payment,No
+C10361,S10361,2026-05-04 15:07:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0111,Books,14999,30,4.4,9,10499.3,1,197,Wallet,1,0,Success,None,,Yes
+C10362,S10362,2026-04-11 00:10:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0412,Fashion,1499,25,4.9,6,3372.75,3,116,Credit Card,1,0,Success,None,,Yes
+C10363,S10363,2026-04-23 15:12:00,product_view>add_to_cart>checkout_start>exit,P0298,Sports,799,5,4.0,10,2277.15,3,897,Wallet,0,0,Not Attempted,None,Checkout took too long,No
+C10364,S10364,2026-02-15 23:16:00,product_view>add_to_cart>exit,P0302,Fashion,59999,20,4.3,8,95998.4,2,0,Credit Card,0,0,Not Attempted,None,Changed my mind,No
+C10365,S10365,2026-06-14 04:40:00,search>product_view>add_to_cart>checkout_start>exit,P0425,Beauty,9999,15,4.5,12,16998.3,2,399,Wallet,0,0,Not Attempted,None,I need faster delivery,No
+C10366,S10366,2026-01-02 05:06:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0352,Books,1499,25,3.9,7,2248.5,2,178,Debit Card,1,0,Success,None,,Yes
+C10367,S10367,2026-03-23 09:47:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0893,Books,2499,15,4.2,9,6372.45,3,288,Debit Card,1,0,Success,None,,Yes
+C10368,S10368,2026-04-09 09:15:00,product_view>product_compare>product_view>product_compare>exit,P0369,Beauty,59999,25,4.1,2,44999.25,1,0,UPI,0,0,Not Attempted,None,Product specifications are confusing,No
+C10369,S10369,2026-06-15 07:42:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0664,Electronics,2499,20,4.2,9,1999.2,1,555,Credit Card,2,2,Failed,Insufficient Funds,Payment gateway is not working,No
+C10370,S10370,2026-04-02 13:26:00,product_view>add_to_cart>exit,P0506,Fashion,3999,5,3.7,1,11397.15,3,45,Credit Card,0,0,Not Attempted,None,Price is too high,No
+C10371,S10371,2026-05-15 07:16:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0467,Accessories,499,5,4.1,8,948.1,2,112,UPI,1,0,Success,None,,Yes
+C10372,S10372,2026-04-05 14:40:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0497,Books,9999,15,4.4,1,25497.45,3,272,Wallet,1,0,Success,None,,Yes
+C10373,S10373,2026-02-20 02:55:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0692,Sports,14999,20,4.9,3,23998.4,2,308,UPI,2,2,Failed,Insufficient Funds,Transaction failed,No
+C10374,S10374,2026-03-16 05:09:00,product_view>add_to_cart>checkout_start>exit,P0936,Books,3999,15,4.6,8,3399.15,1,835,Net Banking,0,0,Not Attempted,None,Checkout took too long,No
+C10375,S10375,2026-04-05 00:03:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0316,Sports,999,5,5.0,3,2847.15,3,595,Credit Card,2,2,Failed,Bank Timeout,Payment gateway is not working,No
+C10376,S10376,2026-05-04 06:07:00,product_view>product_compare>add_to_cart>exit,P0590,Accessories,1499,0,3.7,3,2998.0,2,41,UPI,0,0,Not Attempted,None,Price is too high,No
+C10377,S10377,2026-04-25 22:30:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0686,Electronics,999,0,4.6,3,999.0,1,223,Wallet,1,0,Success,None,,Yes
+C10378,S10378,2026-01-04 17:21:00,product_view>product_compare>add_to_cart>exit,P0187,Sports,1499,15,4.2,10,2548.3,2,0,Net Banking,0,0,Not Attempted,None,Will buy later,No
+C10379,S10379,2026-04-24 18:51:00,search>product_view>add_to_cart>exit,P0271,Sports,59999,25,5.0,6,134997.75,3,0,Credit Card,0,0,Not Attempted,None,,No
+C10380,S10380,2026-01-21 02:21:00,product_view>product_compare>add_to_cart>exit,P0307,Electronics,14999,5,3.7,9,14249.05,1,9,Credit Card,0,0,Not Attempted,None,Too expensive,No
+C10381,S10381,2026-01-18 07:09:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0775,Accessories,999,20,3.6,9,2397.6,3,644,Net Banking,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10382,S10382,2026-02-12 02:38:00,product_view>product_compare>product_view>product_compare>exit,P0908,Accessories,5999,10,3.8,10,16197.3,3,0,Net Banking,0,0,Not Attempted,None,Product specifications are confusing,No
+C10383,S10383,2026-06-16 00:13:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0390,Fashion,24999,20,2.9,7,19999.2,1,193,Wallet,1,0,Success,None,,Yes
+C10384,S10384,2026-01-02 15:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0770,Grocery,1499,25,3.8,6,1124.25,1,313,Wallet,3,3,Failed,OTP Failure,Transaction failed,No
+C10385,S10385,2026-03-08 21:31:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0796,Sports,5999,30,3.7,4,12597.9,3,464,Debit Card,2,2,Failed,Card Declined,Unable to complete payment,No
+C10386,S10386,2026-04-16 11:47:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0892,Books,59999,15,4.2,3,152997.45,3,765,Credit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10387,S10387,2026-02-09 08:58:00,product_view>add_to_cart>checkout_start>exit,P0904,Grocery,3999,30,4.3,7,8397.9,3,254,Net Banking,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10388,S10388,2026-06-18 21:09:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0190,Grocery,799,10,5.0,4,2157.3,3,494,Net Banking,3,3,Failed,Payment Gateway Error,Unable to complete payment,No
+C10389,S10389,2026-05-10 21:03:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0892,Electronics,999,25,4.6,8,749.25,1,581,Credit Card,3,3,Failed,Payment Gateway Error,Transaction failed,No
+C10390,S10390,2026-05-08 11:34:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0729,Beauty,999,25,3.8,1,2247.75,3,579,UPI,2,2,Failed,Card Declined,Payment gateway is not working,No
+C10391,S10391,2026-03-16 03:26:00,product_view>product_compare>add_to_cart>exit,P0630,Beauty,499,25,3.6,2,1122.75,3,0,Wallet,0,0,Not Attempted,None,Just browsing,No
+C10392,S10392,2026-02-11 12:42:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0565,Beauty,5999,20,4.4,1,9598.4,2,188,Wallet,1,0,Success,None,,Yes
+C10393,S10393,2026-02-23 21:36:00,product_view>product_compare>product_view>product_compare>exit,P0219,Books,14999,10,3.4,9,40497.3,3,0,Net Banking,0,0,Not Attempted,None,Product specifications are confusing,No
+C10394,S10394,2026-05-19 05:27:00,product_view>add_to_cart>checkout_start>exit,P0894,Books,9999,25,5.0,8,7499.25,1,991,Debit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10395,S10395,2026-05-04 13:28:00,search>product_view>add_to_cart>checkout_start>exit,P0919,Beauty,3999,15,4.7,8,3399.15,1,355,Debit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10396,S10396,2026-04-12 06:52:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0587,Home,3999,10,3.8,4,7198.2,2,804,Credit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10397,S10397,2026-05-15 05:08:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0993,Beauty,2499,5,3.2,4,2374.05,1,90,Credit Card,1,0,Success,None,,Yes
+C10398,S10398,2026-06-17 20:21:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0792,Fashion,39999,15,4.8,10,101997.45,3,140,Debit Card,1,0,Success,None,,Yes
+C10399,S10399,2026-03-31 23:04:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0602,Sports,999,30,4.0,9,699.3,1,264,UPI,1,0,Success,None,,Yes
+C10400,S10400,2026-03-19 08:53:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0653,Accessories,499,20,4.8,6,1197.6,3,445,UPI,2,2,Failed,Card Declined,Payment failed,No
+C10401,S10401,2026-01-03 11:38:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0488,Beauty,24999,0,3.2,6,49998.0,2,317,Debit Card,2,2,Failed,Payment Gateway Error,Unable to complete payment,No
+C10402,S10402,2026-03-08 22:44:00,product_view>add_to_cart>exit,P0610,Home,5999,5,3.8,7,11398.1,2,146,Debit Card,0,0,Not Attempted,None,Price is too high,No
+C10403,S10403,2026-06-28 14:30:00,product_view>product_compare>product_view>product_compare>exit,P0933,Beauty,799,25,4.1,5,1797.75,3,0,Credit Card,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10404,S10404,2026-02-02 11:36:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0611,Grocery,999,30,4.1,15,1398.6,2,204,Debit Card,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10405,S10405,2026-01-19 08:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0161,Home,1499,30,3.9,5,3147.9,3,364,Debit Card,2,2,Failed,Payment Gateway Error,Transaction failed,No
+C10406,S10406,2026-06-19 23:17:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0452,Sports,499,15,4.4,2,1272.45,3,512,Wallet,3,3,Failed,Payment Gateway Error,Payment failed twice,No
+C10407,S10407,2026-06-28 14:56:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0463,Sports,3999,25,3.5,9,8997.75,3,326,Net Banking,2,2,Failed,Insufficient Funds,Payment failed twice,No
+C10408,S10408,2026-04-27 22:44:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0531,Books,39999,20,4.0,10,31999.2,1,340,Debit Card,2,2,Failed,Card Declined,Unable to complete payment,No
+C10409,S10409,2026-04-21 12:58:00,search>product_view>product_compare>product_view>exit,P0377,Grocery,9999,30,4.2,6,20997.9,3,0,Credit Card,0,0,Not Attempted,None,Product specifications are confusing,No
+C10410,S10410,2026-05-01 20:25:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0861,Sports,59999,25,4.4,2,89998.5,2,200,UPI,1,0,Success,None,,Yes
+C10411,S10411,2026-01-11 03:10:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0889,Electronics,5999,20,4.5,2,14397.6,3,118,Net Banking,1,0,Success,None,,Yes
+C10412,S10412,2026-02-15 08:53:00,search>product_view>add_to_cart>checkout_start>exit,P0553,Sports,39999,5,3.5,12,37999.05,1,419,Debit Card,0,0,Not Attempted,None,Delivery time is too long,No
+C10413,S10413,2026-04-11 04:37:00,search>product_view>add_to_cart>checkout_start>exit,P0238,Accessories,59999,20,3.3,15,95998.4,2,357,Wallet,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10414,S10414,2026-04-09 13:50:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0924,Beauty,799,15,4.8,5,1358.3,2,447,UPI,1,1,Failed,Card Declined,Unable to complete payment,No
+C10415,S10415,2026-03-27 17:57:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0804,Electronics,9999,30,4.3,8,13998.6,2,200,Credit Card,1,0,Success,None,,Yes
+C10416,S10416,2026-03-10 08:28:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0521,Beauty,14999,15,3.7,7,38247.45,3,80,Credit Card,1,0,Success,None,,Yes
+C10417,S10417,2026-03-19 04:47:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0629,Beauty,24999,30,5.0,5,52497.9,3,278,Net Banking,1,0,Success,None,,Yes
+C10418,S10418,2026-01-13 19:07:00,product_view>add_to_cart>checkout_start>exit,P0239,Home,2499,0,4.2,12,4998.0,2,257,Credit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10419,S10419,2026-06-26 20:45:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0290,Electronics,799,10,4.7,5,1438.2,2,63,UPI,1,0,Success,None,,Yes
+C10420,S10420,2026-04-01 04:28:00,product_view>add_to_cart>exit,P0450,Beauty,5999,10,4.1,8,10798.2,2,0,UPI,0,0,Not Attempted,None,,No
+C10421,S10421,2026-01-14 07:53:00,search>product_view>product_compare>product_view>exit,P0285,Accessories,1499,30,5.0,5,1049.3,1,0,Credit Card,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10422,S10422,2026-02-06 14:13:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0852,Accessories,799,20,5.0,4,1917.6,3,552,Credit Card,1,1,Failed,Payment Gateway Error,Transaction failed,No
+C10423,S10423,2026-01-23 13:38:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0592,Sports,39999,10,4.0,4,35999.1,1,402,Credit Card,2,2,Failed,Bank Timeout,Payment failed twice,No
+C10424,S10424,2026-05-25 22:44:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0698,Sports,799,15,4.6,4,679.15,1,212,Net Banking,1,0,Success,None,,Yes
+C10425,S10425,2026-01-29 13:10:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0889,Books,799,5,4.5,3,2277.15,3,362,UPI,3,3,Failed,Insufficient Funds,Transaction failed,No
+C10426,S10426,2026-05-25 09:58:00,product_view>add_to_cart>exit,P0228,Fashion,9999,5,4.9,6,28497.15,3,0,Credit Card,0,0,Not Attempted,None,,No
+C10427,S10427,2026-03-07 12:51:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0356,Home,499,15,3.6,9,1272.45,3,358,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10428,S10428,2026-05-14 15:54:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0381,Accessories,24999,30,4.5,9,52497.9,3,198,Debit Card,1,0,Success,None,,Yes
+C10429,S10429,2026-03-09 03:56:00,search>product_view>product_compare>product_view>exit,P0100,Accessories,39999,20,4.7,7,31999.2,1,0,Wallet,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10430,S10430,2026-05-01 04:06:00,search>product_view>product_compare>product_view>exit,P0294,Grocery,14999,25,3.1,8,11249.25,1,0,Debit Card,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10431,S10431,2026-04-06 13:53:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0144,Fashion,999,5,3.4,1,1898.1,2,224,UPI,1,0,Success,None,,Yes
+C10432,S10432,2026-06-02 13:50:00,product_view>product_compare>add_to_cart>exit,P0773,Grocery,9999,10,3.0,10,17998.2,2,18,Credit Card,0,0,Not Attempted,None,Too expensive,No
+C10433,S10433,2026-06-19 16:09:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0771,Beauty,9999,30,4.0,2,20997.9,3,392,Wallet,2,2,Failed,Bank Timeout,Transaction failed,No
+C10434,S10434,2026-02-18 17:21:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0851,Electronics,799,30,4.5,5,559.3,1,119,UPI,1,0,Success,None,,Yes
+C10435,S10435,2026-04-08 02:51:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0294,Grocery,1499,20,4.9,13,1199.2,1,234,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10436,S10436,2026-05-04 02:54:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0819,Accessories,39999,15,4.1,2,33999.15,1,228,Wallet,1,0,Success,None,,Yes
+C10437,S10437,2026-01-30 03:05:00,search>product_view>add_to_cart>checkout_start>exit,P0460,Accessories,3999,20,5.0,6,6398.4,2,846,Debit Card,0,0,Not Attempted,None,Checkout is complicated,No
+C10438,S10438,2026-03-10 14:40:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0468,Sports,9999,15,3.3,7,8499.15,1,94,UPI,1,0,Success,None,,Yes
+C10439,S10439,2026-06-12 09:53:00,search>product_view>add_to_cart>checkout_start>exit,P0106,Sports,2499,5,3.2,4,2374.05,1,1184,Wallet,0,0,Not Attempted,None,Checkout is complicated,No
+C10440,S10440,2026-01-18 11:56:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0571,Electronics,3999,5,4.1,3,11397.15,3,83,Debit Card,1,0,Success,None,,Yes
+C10441,S10441,2026-04-15 04:29:00,search>product_view>product_compare>product_view>exit,P0682,Grocery,1499,25,4.3,2,2248.5,2,0,Wallet,0,0,Not Attempted,None,Need more information about this product,No
+C10442,S10442,2026-01-08 03:16:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0180,Grocery,499,30,4.1,6,698.6,2,227,Credit Card,1,0,Success,None,,Yes
+C10443,S10443,2026-06-04 23:25:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0749,Electronics,39999,15,3.0,1,33999.15,1,143,Wallet,1,0,Success,None,,Yes
+C10444,S10444,2026-04-02 19:01:00,product_view>add_to_cart>exit,P0256,Beauty,499,25,4.1,7,1122.75,3,0,UPI,0,0,Not Attempted,None,,No
+C10445,S10445,2026-05-24 11:41:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0251,Grocery,999,10,3.4,2,2697.3,3,223,Net Banking,2,2,Failed,Payment Gateway Error,Payment gateway is not working,No
+C10446,S10446,2026-05-22 04:53:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0880,Home,999,15,4.5,9,1698.3,2,248,Wallet,1,0,Success,None,,Yes
+C10447,S10447,2026-04-06 18:28:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0348,Beauty,799,10,4.3,7,2157.3,3,153,Net Banking,1,0,Success,None,,Yes
+C10448,S10448,2026-03-05 17:46:00,product_view>product_compare>product_view>product_compare>exit,P0428,Beauty,3999,20,3.6,1,3199.2,1,0,Net Banking,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10449,S10449,2026-06-18 13:56:00,search>product_view>product_compare>product_view>exit,P0304,Beauty,39999,10,3.8,3,35999.1,1,0,UPI,0,0,Not Attempted,None,Need more information about this product,No
+C10450,S10450,2026-01-03 20:00:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0810,Books,799,10,3.5,8,1438.2,2,284,Wallet,3,3,Failed,Payment Gateway Error,Unable to complete payment,No
+C10451,S10451,2026-04-11 05:44:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0737,Accessories,59999,5,4.1,1,170997.15,3,210,Debit Card,2,2,Failed,Insufficient Funds,Transaction failed,No
+C10452,S10452,2026-02-19 17:14:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0576,Electronics,39999,0,4.6,2,79998.0,2,512,UPI,2,2,Failed,Insufficient Funds,Payment gateway is not working,No
+C10453,S10453,2026-04-03 21:50:00,product_view>product_compare>add_to_cart>checkout_start>exit,P0423,Fashion,9999,30,3.6,15,6999.3,1,191,Net Banking,0,0,Not Attempted,None,Delivery is too late,No
+C10454,S10454,2026-02-15 08:52:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0441,Sports,9999,15,4.4,3,25497.45,3,188,Debit Card,1,0,Success,None,,Yes
+C10455,S10455,2026-02-20 13:19:00,search>product_view>add_to_cart>exit,P0740,Electronics,2499,15,3.8,1,4248.3,2,0,Debit Card,0,0,Not Attempted,None,,No
+C10456,S10456,2026-01-17 07:34:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0633,Grocery,39999,20,3.7,4,95997.6,3,348,Debit Card,2,2,Failed,Payment Gateway Error,Payment failed twice,No
+C10457,S10457,2026-02-07 23:20:00,product_view>add_to_cart>checkout_start>exit,P0694,Home,14999,25,4.0,4,22498.5,2,1178,Net Banking,0,0,Not Attempted,None,Checkout is complicated,No
+C10458,S10458,2026-02-28 03:09:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0670,Fashion,14999,25,3.5,2,11249.25,1,137,Net Banking,1,0,Success,None,,Yes
+C10459,S10459,2026-03-22 23:30:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0255,Sports,1499,0,3.8,3,4497.0,3,216,Wallet,1,0,Success,None,,Yes
+C10460,S10460,2026-02-12 08:52:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0336,Beauty,39999,0,3.4,6,79998.0,2,242,Wallet,1,0,Success,None,,Yes
+C10461,S10461,2026-04-29 14:00:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0288,Books,5999,15,5.0,8,5099.15,1,296,Net Banking,1,0,Success,None,,Yes
+C10462,S10462,2026-02-19 11:01:00,product_view>product_compare>product_view>product_compare>exit,P0327,Grocery,59999,25,4.1,4,44999.25,1,0,Wallet,0,0,Not Attempted,None,Product specifications are confusing,No
+C10463,S10463,2026-03-20 04:01:00,search>product_view>product_compare>product_view>exit,P0894,Grocery,499,20,3.7,7,798.4,2,0,Wallet,0,0,Not Attempted,None,I am not sure which product to choose,No
+C10464,S10464,2026-04-06 02:45:00,search>product_view>add_to_cart>checkout_start>exit,P0562,Fashion,9999,30,4.2,1,6999.3,1,640,Net Banking,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10465,S10465,2026-04-05 06:59:00,product_view>add_to_cart>checkout_start>checkout_start>exit,P0294,Electronics,2499,15,4.0,7,4248.3,2,655,Net Banking,0,0,Not Attempted,None,Checkout is complicated,No
+C10466,S10466,2026-03-26 17:24:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0192,Accessories,59999,20,4.0,2,143997.6,3,142,Net Banking,1,0,Success,None,,Yes
+C10467,S10467,2026-03-24 09:57:00,search>product_view>add_to_cart>checkout_start>exit,P0283,Electronics,9999,20,4.4,4,7999.2,1,726,Credit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10468,S10468,2026-01-22 02:47:00,product_view>product_compare>add_to_cart>exit,P0749,Accessories,3999,5,4.5,9,11397.15,3,97,Credit Card,0,0,Not Attempted,None,Too expensive,No
+C10469,S10469,2026-05-21 04:34:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0443,Home,24999,30,3.8,3,17499.3,1,138,UPI,1,0,Success,None,,Yes
+C10470,S10470,2026-02-26 16:18:00,product_view>add_to_cart>checkout_start>exit,P0395,Accessories,39999,5,3.8,2,37999.05,1,1069,Debit Card,0,0,Not Attempted,None,I had trouble completing checkout,No
+C10471,S10471,2026-06-06 01:20:00,search>product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0656,Accessories,499,20,3.9,8,1197.6,3,80,Net Banking,1,0,Success,None,,Yes
+C10472,S10472,2026-04-20 18:45:00,product_view>product_compare>add_to_cart>exit,P0350,Electronics,14999,0,2.8,10,14999.0,1,89,Credit Card,0,0,Not Attempted,None,Too expensive,No
+C10473,S10473,2026-01-27 19:09:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0783,Electronics,24999,30,3.3,10,17499.3,1,101,Net Banking,1,0,Success,None,,Yes
+C10474,S10474,2026-05-03 16:24:00,product_view>add_to_cart>checkout_start>exit,P0725,Sports,39999,25,4.9,12,89997.75,3,227,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10475,S10475,2026-03-01 02:25:00,product_view>add_to_cart>checkout_start>exit,P0488,Books,799,30,5.0,7,559.3,1,881,Credit Card,0,0,Not Attempted,None,Too many checkout steps,No
+C10476,S10476,2026-04-07 06:43:00,search>product_view>add_to_cart>checkout_start>exit,P0637,Grocery,1499,25,4.0,8,1124.25,1,489,Wallet,0,0,Not Attempted,None,Delivery time is too long,No
+C10477,S10477,2026-03-20 01:49:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>exit,P0365,Books,14999,20,4.4,10,11999.2,1,553,Net Banking,3,3,Failed,OTP Failure,Payment gateway is not working,No
+C10478,S10478,2026-05-28 10:07:00,product_view>product_compare>add_to_cart>exit,P0724,Home,1499,25,4.3,5,1124.25,1,0,Net Banking,0,0,Not Attempted,None,,No
+C10479,S10479,2026-05-15 14:02:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0918,Beauty,24999,15,5.0,7,42498.3,2,223,Credit Card,1,0,Success,None,,Yes
+C10480,S10480,2026-02-06 23:00:00,search>product_view>add_to_cart>checkout_start>exit,P0360,Sports,799,10,4.7,12,1438.2,2,471,Debit Card,0,0,Not Attempted,None,Delivery is too late,No
+C10481,S10481,2026-06-01 19:15:00,search>product_view>add_to_cart>exit,P0298,Home,3999,30,4.0,6,5598.6,2,0,Credit Card,0,0,Not Attempted,None,,No
+C10482,S10482,2026-06-12 17:27:00,search>product_view>add_to_cart>checkout_start>exit,P0573,Books,5999,25,3.6,1,8998.5,2,1148,Debit Card,0,0,Not Attempted,None,Checkout took too long,No
+C10483,S10483,2026-02-08 05:54:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0918,Books,3999,0,3.2,3,3999.0,1,206,Wallet,1,0,Success,None,,Yes
+C10484,S10484,2026-04-21 14:17:00,search>product_view>add_to_cart>exit,P0291,Grocery,24999,0,4.2,5,49998.0,2,60,Net Banking,0,0,Not Attempted,None,Looking for a cheaper option,No
+C10485,S10485,2026-03-24 14:24:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0321,Sports,14999,10,3.7,3,13499.1,1,66,Net Banking,1,0,Success,None,,Yes
+C10486,S10486,2026-05-26 18:59:00,product_view>add_to_cart>exit,P0612,Accessories,999,5,3.3,6,2847.15,3,0,Debit Card,0,0,Not Attempted,None,,No
+C10487,S10487,2026-01-19 05:16:00,product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>exit,P0310,Home,59999,0,3.7,8,179997.0,3,531,Debit Card,3,3,Failed,Bank Timeout,Unable to complete payment,No
+C10488,S10488,2026-03-27 07:48:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0205,Electronics,14999,30,3.5,5,20998.6,2,133,Credit Card,1,0,Success,None,,Yes
+C10489,S10489,2026-02-20 16:42:00,product_view>product_compare>add_to_cart>checkout_start>payment_attempt>purchase,P0891,Books,9999,25,5.0,2,7499.25,1,203,UPI,1,0,Success,None,,Yes
+C10490,S10490,2026-04-04 21:57:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0311,Fashion,14999,10,4.6,9,13499.1,1,78,Credit Card,1,0,Success,None,,Yes
+C10491,S10491,2026-02-27 00:25:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0653,Books,9999,0,4.1,3,29997.0,3,82,Net Banking,1,0,Success,None,,Yes
+C10492,S10492,2026-03-19 23:15:00,search>product_view>add_to_cart>exit,P0283,Grocery,59999,5,4.9,10,170997.15,3,50,Debit Card,0,0,Not Attempted,None,Too expensive,No
+C10493,S10493,2026-06-27 14:04:00,product_view>add_to_cart>checkout_start>payment_attempt>purchase,P0681,Accessories,999,0,4.1,8,1998.0,2,96,Credit Card,1,0,Success,None,,Yes
+C10494,S10494,2026-06-07 02:11:00,search>product_view>product_compare>product_view>exit,P0472,Sports,5999,5,3.6,6,11398.1,2,0,UPI,0,0,Not Attempted,None,Need more information about this product,No
+C10495,S10495,2026-03-29 11:15:00,search>product_view>add_to_cart>checkout_start>exit,P0966,Accessories,999,10,4.9,8,899.1,1,464,Net Banking,0,0,Not Attempted,None,Delivery is too late,No
+C10496,S10496,2026-05-25 14:11:00,search>product_view>add_to_cart>checkout_start>payment_attempt>payment_failed>payment_attempt>payment_failed>exit,P0645,Sports,9999,15,4.4,10,25497.45,3,376,Credit Card,1,1,Failed,Card Declined,Payment failed twice,No
+C10497,S10497,2026-05-29 12:03:00,product_view>add_to_cart>checkout_start>exit,P0903,Grocery,5999,20,3.5,14,4799.2,1,483,UPI,0,0,Not Attempted,None,Can I get this product earlier?,No
+C10498,S10498,2026-03-01 13:35:00,search>product_view>add_to_cart>exit,P0941,Fashion,9999,5,4.0,5,9499.05,1,0,Wallet,0,0,Not Attempted,None,Changed my mind,No
+C10499,S10499,2026-01-17 19:32:00,search>product_view>product_compare>product_view>exit,P0936,Beauty,999,20,3.6,1,2397.6,3,0,Wallet,0,0,Not Attempted,None,I cannot decide between the products,No
+C10500,S10500,2026-02-05 22:52:00,search>product_view>product_compare>product_view>exit,P0797,Beauty,3999,10,3.3,10,10797.3,3,0,Debit Card,0,0,Not Attempted,None,I cannot decide between the products,No

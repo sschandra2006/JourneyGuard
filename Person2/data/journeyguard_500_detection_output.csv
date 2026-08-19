@@ -1,0 +1,9 @@
+customer_id,device,customer_type,cart_value,journey,session_duration_sec,checkout_duration_sec,payment_attempts,payment_failures,delivery_days,products_viewed,reviews_viewed,specifications_viewed,comparisons,support_contacts,previous_orders,discount_pct,abandoned,friction_type,abandonment_probability,risk_score,risk_level
+CUST_1001,Mobile,NEW,149.99,Home > Product > Cart > Checkout > Payment,420,240,3,2,3,4,2,1,1,0,0,10.0,True,PAYMENT,0.85,88.5,CRITICAL
+CUST_1002,Desktop,RETURNING,299.50,Home > Search > Product > Cart > Checkout,610,180,1,0,8,6,5,4,2,1,3,5.0,True,DELIVERY,0.65,68.0,HIGH
+CUST_1003,Mobile,NEW,89.00,Home > Product > Specs > Reviews > Cart,350,45,0,0,2,8,9,6,4,0,0,0.0,True,PRODUCT_INFORMATION,0.45,48.2,MEDIUM
+CUST_1004,Desktop,RETURNING,450.00,Home > Category > Product > Cart > Coupon,280,60,0,0,3,3,1,1,0,0,2,5.0,True,PRICE,0.72,75.0,HIGH
+CUST_1005,Mobile,RETURNING,75.25,Home > Product > Cart > Checkout > Payment,180,30,1,0,2,2,1,0,0,0,5,0.0,False,NONE,0.05,5.0,LOW
+CUST_1006,Desktop,NEW,120.00,Home > Product > Cart > Checkout,500,310,1,0,4,3,2,1,0,0,2,0.0,True,CHECKOUT,0.58,62.0,HIGH
+CUST_1007,Mobile,RETURNING,210.00,Home > Product > Support > Cart,480,90,0,0,3,4,3,2,1,1,3,15.0,True,SUPPORT,0.60,64.0,HIGH
+CUST_1008,Desktop,NEW,55.00,Home > Product > Error,220,0,0,0,3,2,1,0,0,0,0,0.0,True,TECHNICAL,0.80,82.0,CRITICAL
