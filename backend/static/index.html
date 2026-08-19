@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JourneyGuard AI — Customer Journey Intelligence & Recovery Platform</title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <!-- TOP NAVBAR -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="logo-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="brand-text">
+        <span class="brand-name">JourneyGuard <span class="badge-ai">AI</span></span>
+        <span class="brand-sub">Customer Journey Intelligence Platform</span>
+      </div>
+    </div>
+    <div class="nav-actions">
+      <button class="btn btn-primary" id="btnUploadModal"><i class="fa-solid fa-cloud-arrow-up"></i> Upload CSV</button>
+      <button class="btn btn-outline" id="btnExportCSV" style="display:none;"><i class="fa-solid fa-download"></i> Export CSV</button>
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="dashboard-container">
+
+    <!-- UPLOAD & PROGRESS BANNER SECTION -->
+    <section class="upload-section" id="uploadSection">
+      <div class="upload-card">
+        <div class="upload-header">
+          <h2><i class="fa-solid fa-file-csv"></i> Analyze Customer Journey Data</h2>
+          <p>Upload any customer journey CSV to automatically detect friction points, predict abandonment risk using ML, generate AI root-cause analysis, and run recovery simulations — all in under 30 seconds.</p>
+        </div>
+
+        <div class="dropzone" id="dropzone">
+          <i class="fa-solid fa-cloud-arrow-up dropzone-icon"></i>
+          <h3>Drag & Drop your customer CSV file here</h3>
+          <p>or <label for="csvFileInput" class="browse-link">browse files</label> from your computer</p>
+          <input type="file" id="csvFileInput" accept=".csv" class="file-input">
+          <span class="file-hint">Supports custom schemas, aliases, and up to 50,000 customer rows.</span>
+        </div>
+
+        <!-- UPLOAD ERROR DISPLAY -->
+        <div class="upload-error-box" id="uploadErrorBox" style="display: none;"></div>
+
+        <!-- FILE PREVIEW & VALIDATION SUMMARY -->
+        <div class="file-summary-box" id="fileSummaryBox" style="display: none;">
+          <div class="summary-meta">
+            <div class="meta-item"><i class="fa-solid fa-file-lines"></i> <strong id="summaryFilename">filename.csv</strong></div>
+            <div class="meta-item"><i class="fa-solid fa-users"></i> <span id="summaryRowCount">500</span> Customers</div>
+            <div class="meta-item"><i class="fa-solid fa-table-columns"></i> <span id="summaryColCount">28</span> Columns</div>
+            <div class="meta-item"><i class="fa-solid fa-circle-check text-success"></i> <span id="summaryStatus">Schema Validated</span></div>
+          </div>
+          <div class="detected-fields-list" id="detectedFieldsList"></div>
+          <div class="summary-actions">
+            <button class="btn btn-success btn-lg" id="btnStartAnalysis"><i class="fa-solid fa-play"></i> START ANALYSIS</button>
+            <button class="btn btn-outline" id="btnChangeFile"><i class="fa-solid fa-folder-open"></i> Upload Different File</button>
+          </div>
+        </div>
+
+        <!-- PROGRESS BAR DISPLAY -->
+        <div class="progress-box" id="progressBox" style="display: none;">
+          <div class="progress-header">
+            <span class="progress-title" id="progressStepTitle">Processing Pipeline...</span>
+            <span class="progress-pct" id="progressPctText">0%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <p class="progress-details" id="progressDetailsText">Initializing ML detection engine...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXECUTIVE KPI CARDS -->
+    <section class="kpi-grid" id="kpiSection" style="display: none;">
+      <div class="kpi-card">
+        <div class="kpi-icon icon-blue"><i class="fa-solid fa-users"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">CUSTOMERS ANALYZED</span>
+          <h3 class="kpi-val" id="kpiCustomers">0</h3>
+          <span class="kpi-sub">Total dataset rows</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon icon-orange"><i class="fa-solid fa-user-xmark"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">ABANDONMENT RATE</span>
+          <h3 class="kpi-val" id="kpiAbandonmentRate">0%</h3>
+          <span class="kpi-sub">Cart drop-off rate</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon icon-red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">HIGH-RISK CUSTOMERS</span>
+          <h3 class="kpi-val" id="kpiHighRisk">0</h3>
+          <span class="kpi-sub">Critical / High priority</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon icon-purple"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">REVENUE AT RISK</span>
+          <h3 class="kpi-val" id="kpiRevenueAtRisk">₹0</h3>
+          <span class="kpi-sub">Total cart value at risk</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon icon-green"><i class="fa-solid fa-arrow-trend-up"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">RECOVERY OPPORTUNITY</span>
+          <h3 class="kpi-val" id="kpiRecoveryOpportunity">₹0</h3>
+          <span class="kpi-sub">Recoverable revenue</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-icon icon-teal"><i class="fa-solid fa-bullseye"></i></div>
+        <div class="kpi-content">
+          <span class="kpi-label">RECOVERY RATE</span>
+          <h3 class="kpi-val" id="kpiRecoveryRate">0%</h3>
+          <span class="kpi-sub">Target recovery potential</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI BUSINESS INSIGHTS HERO BANNER -->
+    <section class="insights-section" id="insightsSection" style="display: none;">
+      <div class="insights-card">
+        <div class="insights-header">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h3>AI Executive Insights & Action Plan</h3>
+        </div>
+        <div class="insights-list" id="insightsList">
+          <!-- Dynamic insights inserted via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS GRID -->
+    <section class="charts-grid" id="chartsSection" style="display: none;">
+      <!-- FRICTION OVERVIEW CHART -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <h3><i class="fa-solid fa-chart-pie"></i> Where Are Customers Struggling?</h3>
+          <span class="chart-sub">Friction distribution across customer journeys</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="frictionChart"></canvas>
+        </div>
+      </div>
+
+      <!-- JOURNEY FUNNEL CHART -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <h3><i class="fa-solid fa-filter"></i> Customer Journey Funnel</h3>
+          <span class="chart-sub">Stage drop-offs & conversion flow</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="funnelChart"></canvas>
+        </div>
+      </div>
+
+      <!-- RISK DISTRIBUTION CHART -->
+      <div class="chart-card">
+        <div class="chart-header">
+          <h3><i class="fa-solid fa-chart-bar"></i> Abandonment Risk Distribution</h3>
+          <span class="chart-sub">Customer segmentation by risk score</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="riskChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER INVESTIGATION TABLE & FILTERS -->
+    <section class="investigation-section" id="investigationSection" style="display: none;">
+      <div class="table-card">
+        <div class="table-header">
+          <div>
+            <h3><i class="fa-solid fa-magnifying-glass-chart"></i> Customer Investigation Table</h3>
+            <p>Click any customer row to inspect their journey timeline, AI root-cause analysis, evidence signals, and simulate the recovery outcome.</p>
+          </div>
+          <div class="table-search">
+            <i class="fa-solid fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search Customer ID...">
+          </div>
+        </div>
+
+        <!-- FILTERS BAR -->
+        <div class="filters-bar">
+          <div class="filter-group">
+            <label><i class="fa-solid fa-triangle-exclamation"></i> Risk:</label>
+            <select id="filterRisk">
+              <option value="ALL">All Risk Levels</option>
+              <option value="CRITICAL">Critical / Immediate Attention</option>
+              <option value="HIGH">High Risk</option>
+              <option value="MEDIUM">Needs Monitoring</option>
+              <option value="LOW">Low Risk</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label><i class="fa-solid fa-bolt"></i> Friction:</label>
+            <select id="filterFriction">
+              <option value="ALL">All Friction Types</option>
+              <option value="PAYMENT">Payment</option>
+              <option value="DELIVERY">Delivery</option>
+              <option value="PRODUCT_INFORMATION">Product Information</option>
+              <option value="PRICE">Price</option>
+              <option value="CHECKOUT">Checkout</option>
+              <option value="SUPPORT">Support</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label><i class="fa-solid fa-laptop"></i> Device:</label>
+            <select id="filterDevice">
+              <option value="ALL">All Devices</option>
+              <option value="mobile">Mobile</option>
+              <option value="desktop">Desktop</option>
+              <option value="tablet">Tablet</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label><i class="fa-solid fa-user-tag"></i> Type:</label>
+            <select id="filterCustomerType">
+              <option value="ALL">All Customer Types</option>
+              <option value="new">New Customer</option>
+              <option value="returning">Returning Customer</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- DATA TABLE -->
+        <div class="table-responsive">
+          <table class="data-table" id="customerTable">
+            <thead>
+              <tr>
+                <th>Customer</th>
+                <th>Device</th>
+                <th>Cart Value</th>
+                <th>Friction Type</th>
+                <th>Abandonment Risk</th>
+                <th>AI Root Cause</th>
+                <th>Recommended Recovery</th>
+                <th>Priority</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="customerTableBody">
+              <!-- Rows populated via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CUSTOMER DETAIL MODAL -->
+  <div class="modal-backdrop" id="customerModal" style="display: none;">
+    <div class="modal-card">
+      <button class="modal-close" id="btnCloseModal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header">
+        <div class="modal-customer-badge">
+          <h2 id="modalCustomerId">C1024</h2>
+          <span class="badge" id="modalRiskBadge">CRITICAL RISK</span>
+        </div>
+        <div class="modal-metrics">
+          <div class="m-metric">
+            <span class="m-label">Cart Value</span>
+            <span class="m-val" id="modalCartValue">₹45,000</span>
+          </div>
+          <div class="m-metric">
+            <span class="m-label">Device</span>
+            <span class="m-val" id="modalDevice">Mobile</span>
+          </div>
+          <div class="m-metric">
+            <span class="m-label">Segment</span>
+            <span class="m-val" id="modalCustomerType">Returning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <!-- JOURNEY TIMELINE -->
+        <div class="modal-section">
+          <h4><i class="fa-solid fa-route"></i> Customer Journey Flow</h4>
+          <div class="journey-timeline" id="modalJourneyTimeline"></div>
+        </div>
+
+        <!-- AI DIAGNOSTICS & EVIDENCE GRID -->
+        <div class="modal-grid">
+          <!-- AI ROOT CAUSE -->
+          <div class="modal-box">
+            <h4><i class="fa-solid fa-brain"></i> AI Root-Cause Analysis</h4>
+            <div class="ai-confidence-tag"><i class="fa-solid fa-certificate"></i> AI Confidence: <span id="modalAiConfidence">94%</span></div>
+            <p class="root-cause-text" id="modalRootCause">Repeated payment failures caused customer abandonment during payment step.</p>
+            
+            <h5 class="sub-head"><i class="fa-solid fa-list-check"></i> Evidence Signals</h5>
+            <ul class="evidence-list" id="modalEvidenceList"></ul>
+          </div>
+
+          <!-- RECOMMENDED RECOVERY -->
+          <div class="modal-box">
+            <h4><i class="fa-solid fa-headset"></i> Recommended Recovery Action</h4>
+            <div class="action-highlight-box">
+              <div class="action-name" id="modalActionName">ALTERNATIVE PAYMENT</div>
+              <p class="action-reason" id="modalActionReason">An alternative payment method will remove payment blockage and recover transaction.</p>
+              <div class="priority-tag"><i class="fa-solid fa-bell"></i> Priority: <strong id="modalPriority">HIGH</strong></div>
+            </div>
+
+            <!-- SIMULATE RECOVERY BUTTON & DISPLAY -->
+            <div class="simulation-area">
+              <button class="btn btn-warning btn-block" id="btnSimulateRecovery">
+                <i class="fa-solid fa-wand-magic"></i> SIMULATE RECOVERY
+              </button>
+
+              <div class="simulation-result" id="simulationResult" style="display: none;">
+                <div class="sim-badge"><i class="fa-solid fa-flask"></i> SIMULATED RESULT</div>
+                <div class="sim-compare">
+                  <div class="sim-state">
+                    <span class="sim-lbl">BEFORE</span>
+                    <span class="sim-score text-danger" id="simBeforeScore">91% Risk</span>
+                  </div>
+                  <div class="sim-arrow"><i class="fa-solid fa-right-long"></i></div>
+                  <div class="sim-state">
+                    <span class="sim-lbl">AFTER RECOVERY</span>
+                    <span class="sim-score text-success" id="simAfterScore">18% Risk</span>
+                  </div>
+                </div>
+                <div class="sim-outcome">
+                  <span>Status: <strong class="text-success" id="simStatus">RECOVERED</strong></span>
+                  <span>Revenue Opportunity: <strong class="text-purple" id="simRevenue">₹45,000</strong></span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

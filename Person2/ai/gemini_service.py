@@ -8,6 +8,9 @@ import time
 import hashlib
 from typing import Dict, Any, Optional
 from pathlib import Path
+from dotenv import load_dotenv
+
+load_dotenv()
 
 from .schemas import GeminiAnalysis
 from .prompts import SYSTEM_PROMPT, build_customer_analysis_prompt
@@ -78,16 +81,13 @@ def _call_gemini_api(prompt: str, api_key: str, model_name: str) -> str:
             response_mime_type="application/json",
             response_schema=GeminiAnalysis,
         )
-        response = client.models.generate_content(
-            model=model_name,
-            contents=prompt,
-            config=config,
-        )
+        # Use Chat.send_message as recommended by Google GenAI SDK
+        chat = client.chats.create(model=model_name, config=config)
+        response = chat.send_message(prompt)
         return response.text
     except ImportError:
         pass
     except Exception as e:
-        # Re-raise if key error or invalid request, let retry handle transient errors
         raise e
 
     # Fallback to legacy google.generativeai SDK if installed
