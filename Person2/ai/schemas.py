@@ -60,3 +60,20 @@ class GeminiAnalysis(BaseModel):
         if not value or not value.strip():
             raise ValueError("Field must not be empty or whitespace only.")
         return value.strip()
+
+
+class ExecutiveInsightsOutput(BaseModel):
+    summary: str = Field(..., description="High-level executive overview of customer friction and revenue risk.")
+    key_findings: List[str] = Field(..., description="List of 3 to 5 critical operational findings with data callouts.")
+    strategic_recommendations: List[str] = Field(..., description="Actionable recommendations for product and operations teams.")
+    estimated_revenue_impact: str = Field(..., description="Summary of expected revenue recovery from interventions.")
+
+
+class CustomerDeepDiveOutput(BaseModel):
+    customer_id: str
+    psychological_root_cause: str = Field(..., description="Detailed behavioral/psychological diagnosis of why this customer abandoned.")
+    evidence_synthesis: List[str] = Field(default_factory=list, description="Synthesized friction signals from the journey timeline.")
+    recommended_outreach_channel: str = Field(..., description="Best channel: e.g. WhatsApp, Email, In-App Prompt, Phone Outreach.")
+    personalized_outreach_copy: str = Field(..., description="Ready-to-send recovery message template addressed to the customer.")
+    winback_probability: float = Field(..., ge=0.0, le=1.0, description="Estimated probability of winning back this customer with the suggested recovery action.")
+

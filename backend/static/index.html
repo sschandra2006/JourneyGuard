@@ -24,6 +24,7 @@
       </div>
     </div>
     <div class="nav-actions">
+      <div class="gemini-status-pill" id="geminiStatusPill" title="Gemini AI status"><i class="fa-solid fa-brain"></i> <span id="geminiStatusText">Gemini AI</span></div>
       <button class="btn btn-primary" id="btnUploadModal"><i class="fa-solid fa-cloud-arrow-up"></i> Upload CSV</button>
       <button class="btn btn-outline" id="btnExportCSV" style="display:none;"><i class="fa-solid fa-download"></i> Export CSV</button>
     </div>
@@ -34,7 +35,25 @@
 
     <!-- UPLOAD & PROGRESS BANNER SECTION -->
     <section class="upload-section" id="uploadSection">
-      <div class="upload-card">
+      <!-- SLIM ACTIVE DATASET BAR (Shown when dashboard is populated) -->
+      <div class="active-dataset-banner" id="activeDatasetBanner" style="display: none;">
+        <div class="dataset-info">
+          <div class="dataset-icon"><i class="fa-solid fa-file-csv"></i></div>
+          <div class="dataset-titles">
+            <strong id="datasetFilename">customer_journey_data.csv</strong>
+            <div class="dataset-badges">
+              <span class="dataset-pill" id="datasetRowsPill"><i class="fa-solid fa-users"></i> 500 Customers</span>
+              <span class="dataset-pill" id="datasetColsPill"><i class="fa-solid fa-table-columns"></i> 19 Columns</span>
+              <span class="dataset-pill badge-complete"><i class="fa-solid fa-circle-check"></i> Analysis Complete</span>
+            </div>
+          </div>
+        </div>
+        <div class="dataset-actions">
+          <button class="btn btn-outline btn-sm" id="btnChangeDataset"><i class="fa-solid fa-folder-open"></i> Upload New Dataset</button>
+        </div>
+      </div>
+
+      <div class="upload-card" id="uploadCard">
         <div class="upload-header">
           <h2><i class="fa-solid fa-file-csv"></i> Analyze Customer Journey Data</h2>
           <p>Upload any customer journey CSV to automatically detect friction points, predict abandonment risk using ML, generate AI root-cause analysis, and run recovery simulations — all in under 30 seconds.</p>
@@ -351,6 +370,46 @@
               </div>
             </div>
 
+          </div>
+        </div>
+
+        <!-- GEMINI FORENSIC DEEP-DIVE & OUTREACH SCRIPT SECTION -->
+        <div class="modal-deepdive-section" id="deepdiveSection">
+          <div class="deepdive-header">
+            <div class="deepdive-title">
+              <i class="fa-solid fa-sparkles text-purple"></i>
+              <h4>Gemini AI Forensic Deep-Dive & Recovery Outreach</h4>
+            </div>
+            <button class="btn btn-purple btn-sm" id="btnGenerateDeepDive">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Deep-Dive
+            </button>
+          </div>
+          
+          <div class="deepdive-content" id="deepdiveContent" style="display: none;">
+            <div class="deepdive-grid">
+              <div class="deepdive-box">
+                <h5><i class="fa-solid fa-head-side-virus"></i> Psychological Friction Diagnosis</h5>
+                <p id="deepdivePsychology" class="deepdive-text"></p>
+                
+                <h5 class="sub-head"><i class="fa-solid fa-magnifying-glass-chart"></i> Journey Signal Synthesis</h5>
+                <ul class="evidence-list" id="deepdiveEvidenceList"></ul>
+              </div>
+              
+              <div class="deepdive-box">
+                <div class="outreach-header">
+                  <h5><i class="fa-solid fa-paper-plane"></i> Personalized Recovery Copy</h5>
+                  <span class="badge badge-purple" id="deepdiveChannel">WhatsApp</span>
+                </div>
+                <div class="outreach-copy-wrapper">
+                  <textarea id="deepdiveMessageText" class="outreach-textarea" readonly rows="4"></textarea>
+                  <button class="btn btn-outline btn-sm copy-btn" id="btnCopyMessage"><i class="fa-solid fa-copy"></i> Copy Message</button>
+                </div>
+                <div class="winback-rate">
+                  <span>Win-back Probability:</span>
+                  <strong class="text-success" id="deepdiveWinback">75%</strong>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>

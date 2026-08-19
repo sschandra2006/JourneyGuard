@@ -9,6 +9,7 @@ let isAnalyzing = false;
 
 document.addEventListener('DOMContentLoaded', () => {
   initEventListeners();
+  checkGeminiHealth();
 });
 
 function initEventListeners() {
@@ -52,6 +53,13 @@ function initEventListeners() {
     });
   }
 
+  const btnChangeDataset = document.getElementById('btnChangeDataset');
+  if (btnChangeDataset) {
+    btnChangeDataset.addEventListener('click', () => {
+      triggerFilePicker();
+    });
+  }
+
   document.getElementById('btnStartAnalysis').addEventListener('click', () => {
     if (!isAnalyzing && currentUploadId) {
       startAnalysisPipeline();
@@ -73,6 +81,26 @@ function initEventListeners() {
     if (e.target.id === 'customerModal') closeModal();
   });
   document.getElementById('btnSimulateRecovery').addEventListener('click', runRecoverySimulation);
+  document.getElementById('btnGenerateDeepDive').addEventListener('click', triggerGeminiDeepDive);
+  document.getElementById('btnCopyMessage').addEventListener('click', copyOutreachMessage);
+}
+
+async function checkGeminiHealth() {
+  try {
+    const res = await fetch('/api/health');
+    const data = await res.json();
+    const pill = document.getElementById('geminiStatusPill');
+    const text = document.getElementById('geminiStatusText');
+    if (data.gemini_api_configured) {
+      pill.classList.add('active');
+      text.textContent = `Gemini AI: Active (${data.gemini_model || 'Flash'})`;
+    } else {
+      pill.classList.remove('active');
+      text.textContent = 'Gemini AI: Fallback Mode';
+    }
+  } catch (e) {
+    console.warn('Could not fetch health status:', e);
+  }
 }
 
 function triggerFilePicker() {
@@ -100,6 +128,10 @@ function resetDashboardState() {
     }
   });
   chartInstances = {};
+
+  // Reset upload card vs active banner view
+  document.getElementById('activeDatasetBanner').style.display = 'none';
+  document.getElementById('uploadCard').style.display = 'block';
 
   // Hide dashboard sections
   document.getElementById('kpiSection').style.display = 'none';
@@ -388,10 +420,23 @@ async function loadAnalysisResults(analysisId) {
     document.getElementById('progressBox').style.display = 'none';
     document.getElementById('btnExportCSV').style.display = 'inline-flex';
 
+    // Switch from Upload Card to Slim Active Dataset Bar
+    document.getElementById('uploadCard').style.display = 'none';
+    const banner = document.getElementById('activeDatasetBanner');
+    banner.style.display = 'flex';
+
+    const fn = fullAnalysisData.summary?.filename || document.getElementById('summaryFilename').textContent || 'customer_journey_data.csv';
+    const rows = fullAnalysisData.summary?.total_rows || fullAnalysisData.customer_count || 0;
+    const cols = fullAnalysisData.summary?.total_columns || 19;
+
+    document.getElementById('datasetFilename').textContent = fn;
+    document.getElementById('datasetRowsPill').innerHTML = `<i class="fa-solid fa-users"></i> ${Number(rows).toLocaleString()} Customers`;
+    document.getElementById('datasetColsPill').innerHTML = `<i class="fa-solid fa-table-columns"></i> ${cols} Columns`;
+
     const btnStart = document.getElementById('btnStartAnalysis');
     if (btnStart) {
       btnStart.disabled = false;
-      btnStart.innerHTML = '<i class="fa-solid fa-circle-check"></i> Analysis Complete';
+      btnStart.innerHTML = '<i class="fa-solid fa-play"></i> START ANALYSIS';
     }
     isAnalyzing = false;
 
@@ -408,7 +453,7 @@ async function loadAnalysisResults(analysisId) {
     }
     renderCustomerTable();
 
-    // Smooth scroll down to KPIs so user sees results
+    // Smooth scroll down to KPIs
     const kpiSection = document.getElementById('kpiSection');
     if (kpiSection) {
       kpiSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -425,8 +470,8 @@ function renderKPIs(kpis) {
   document.getElementById('kpiCustomers').textContent = Number(kpis.customers_analyzed || 0).toLocaleString();
   document.getElementById('kpiAbandonmentRate').textContent = (kpis.abandonment_rate || 0) + '%';
   document.getElementById('kpiHighRisk').textContent = Number(kpis.high_risk_customers || 0).toLocaleString();
-  document.getElementById('kpiRevenueAtRisk').textContent = '₹' + Number(kpis.revenue_at_risk || 0).toLocaleString('en-IN');
-  document.getElementById('kpiRecoveryOpportunity').textContent = '₹' + Number(kpis.recovery_opportunity || 0).toLocaleString('en-IN');
+  document.getElementById('kpiRevenueAtRisk').textContent = '₹' + Math.round(Number(kpis.revenue_at_risk || 0)).toLocaleString('en-IN');
+  document.getElementById('kpiRecoveryOpportunity').textContent = '₹' + Math.round(Number(kpis.recovery_opportunity || 0)).toLocaleString('en-IN');
   document.getElementById('kpiRecoveryRate').textContent = (kpis.recovery_rate || 0) + '%';
 }
 
@@ -692,6 +737,14 @@ async function openCustomerModal(customerId) {
     // Reset simulation view
     document.getElementById('simulationResult').style.display = 'none';
 
+    // Reset Gemini Deep-Dive view
+    document.getElementById('deepdiveContent').style.display = 'none';
+    const btnDeepDive = document.getElementById('btnGenerateDeepDive');
+    if (btnDeepDive) {
+      btnDeepDive.disabled = false;
+      btnDeepDive.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Deep-Dive';
+    }
+
     document.getElementById('customerModal').style.display = 'flex';
 
   } catch (err) {
@@ -730,7 +783,75 @@ async function runRecoverySimulation() {
   }
 }
 
-// 10. EXPORT ENRICHED CSV
+// 10. ON-DEMAND GEMINI AI FORENSIC DEEP-DIVE
+async function triggerGeminiDeepDive() {
+  if (!currentSelectedCustomer || !currentAnalysisId) return;
+
+  const btnDeepDive = document.getElementById('btnGenerateDeepDive');
+  btnDeepDive.disabled = true;
+  btnDeepDive.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Generating Gemini Diagnosis...';
+
+  try {
+    const res = await fetch(`/api/customer-deepdive/${currentAnalysisId}/${currentSelectedCustomer.customer_id}`, {
+      method: 'POST'
+    });
+
+    const data = await res.json();
+
+    if (!data.success || !data.deepdive) {
+      alert('Deep-Dive generation failed: ' + (data.error_detail || 'Unknown error.'));
+      btnDeepDive.disabled = false;
+      btnDeepDive.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Deep-Dive';
+      return;
+    }
+
+    const dd = data.deepdive;
+    document.getElementById('deepdivePsychology').textContent = dd.psychological_root_cause;
+
+    const evidenceList = document.getElementById('deepdiveEvidenceList');
+    evidenceList.innerHTML = '';
+    const evArr = Array.isArray(dd.evidence_synthesis) ? dd.evidence_synthesis : [dd.evidence_synthesis];
+    evArr.forEach(item => {
+      if (item) {
+        const li = document.createElement('li');
+        li.textContent = item;
+        evidenceList.appendChild(li);
+      }
+    });
+
+    document.getElementById('deepdiveChannel').textContent = dd.recommended_outreach_channel || 'WhatsApp';
+    document.getElementById('deepdiveMessageText').value = dd.personalized_outreach_copy || '';
+    document.getElementById('deepdiveWinback').textContent = Math.round((dd.winback_probability || 0.75) * 100) + '%';
+
+    document.getElementById('deepdiveContent').style.display = 'block';
+    btnDeepDive.disabled = false;
+    btnDeepDive.innerHTML = '<i class="fa-solid fa-circle-check text-success"></i> Deep-Dive Ready';
+
+  } catch (err) {
+    alert('Error generating deep-dive: ' + err.message);
+    btnDeepDive.disabled = false;
+    btnDeepDive.innerHTML = '<i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Deep-Dive';
+  }
+}
+
+function copyOutreachMessage() {
+  const textarea = document.getElementById('deepdiveMessageText');
+  if (!textarea || !textarea.value) return;
+
+  navigator.clipboard.writeText(textarea.value).then(() => {
+    const btn = document.getElementById('btnCopyMessage');
+    const origText = btn.innerHTML;
+    btn.innerHTML = '<i class="fa-solid fa-check"></i> Copied!';
+    setTimeout(() => {
+      btn.innerHTML = origText;
+    }, 2000);
+  }).catch(() => {
+    textarea.select();
+    document.execCommand('copy');
+  });
+}
+
+// 11. EXPORT ENRICHED CSV
 function exportEnrichedCSV() {
   if (!currentAnalysisId) return;
   window.open(`/api/export/${currentAnalysisId}`, '_blank');
